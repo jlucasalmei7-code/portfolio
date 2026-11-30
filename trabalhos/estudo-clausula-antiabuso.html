@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudo sobre a cláusula antiabuso</title>
+<meta name="description" content="Estudo sobre a cláusula geral antiabuso do art. 38.º, n.º 2, da LGT após a Diretiva ATAD.">
+<meta name="author" content="João Lucas de Almeida Rodrigues">
+<link rel="canonical" href="https://jlucasalmei7-code.github.io/portfolio/trabalhos/estudo-clausula-antiabuso.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Estudo sobre a cláusula antiabuso">
+<meta property="og:description" content="Estudo sobre a cláusula geral antiabuso do art. 38.º, n.º 2, da LGT após a Diretiva ATAD.">
+<meta property="og:url" content="https://jlucasalmei7-code.github.io/portfolio/trabalhos/estudo-clausula-antiabuso.html">
+<meta property="og:image" content="https://jlucasalmei7-code.github.io/portfolio/img/face.jpg">
+<meta name="twitter:card" content="summary">
+<style>
+@font-face{font-family:"Inter";font-weight:300 550;font-display:swap;src:url(../fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:551 800;font-display:swap;src:url(../fonts/inter-700.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--alt:light-dark(#f5f5f7,#101012);--card:light-dark(#ffffff,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e2e2e7,#2c2c2e);--blue:light-dark(#0066cc,#2997ff);--tint:light-dark(#e8f1fc,#0d2a4a);--proibido:light-dark(#c4161c,#ff6961);--alto:light-dark(#b25000,#ff9f0a);--transp:light-dark(#0066cc,#2997ff);--minimo:light-dark(#1f7a36,#30d158);--fora:light-dark(#6e6e73,#8e8e93);--warnbg:light-dark(#fff5e6,#2a1f0d);--redbg:light-dark(#fdeceb,#2a1212)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--alt);color:var(--ink);font:17px/1.6 "Inter",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:20;height:52px;padding:0 max(5vw,16px);background:rgba(8,20,40,.85);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .in{max-width:1120px;margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav .brand{font:600 16px "Inter",sans-serif;color:#fff;text-decoration:none;white-space:nowrap}
+nav .back{color:#c9d4e4;font-size:13.5px;font-weight:500;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);text-decoration:none;white-space:nowrap}
+nav .back:hover{color:#fff;background:rgba(255,255,255,.12)}
+.top{color:#fff;padding:clamp(48px,7vw,88px) max(5vw,16px) clamp(96px,10vw,128px);background:radial-gradient(60% 60% at 50% 0%,rgba(80,150,255,.26),transparent 70%),linear-gradient(180deg,#081428 0%,#0c2244 60%,#10305c 100%)}
+.top .in{max-width:860px;margin:0 auto}
+.label{font-size:15px;font-weight:600;color:#8ec5ff;margin-bottom:14px}
+h1,h2,h3{font-family:"Inter",sans-serif;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.top h1{font-size:clamp(34px,5vw,56px);line-height:1.05;font-weight:700}
+.top .lead{font-size:clamp(17px,1.6vw,20px);color:#b9c6da;margin:18px 0 0;max-width:58ch}
+.top .meta{font-size:13.5px;color:#8a9bb5;margin-top:16px}
+main{max-width:860px;margin:-72px auto 0;padding:0 max(5vw,16px) 80px;position:relative}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,36px);margin-bottom:20px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 16px 40px rgba(0,0,0,.08)}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;font-weight:600}
+.note{font-size:13.5px;color:var(--soft);margin-top:24px;padding:0 4px}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:0 16px 40px}
+footer a{color:var(--blue);text-decoration:none}
+
+article{font-size:17px}
+article h2{font-size:clamp(22px,2.6vw,28px);margin:44px 0 14px;padding-top:28px;border-top:1px solid var(--line)}
+article h2:first-child{margin-top:0;padding-top:0;border-top:0}
+article h3{font-size:19px;margin:28px 0 10px}
+article p{margin:0 0 14px;max-width:70ch}
+article ul,article ol{margin:0 0 14px;padding-left:22px}
+article li{margin:8px 0;max-width:68ch}
+article strong{font-weight:600}
+.tw{overflow-x:auto;margin:20px 0 24px;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{background:var(--alt);font-weight:600;font-size:14px}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.toc a{font-size:13.5px;color:#c9d4e4;text-decoration:none;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.toc a:hover{color:#fff;background:rgba(255,255,255,.14)}
+@media(max-width:600px){article{font-size:16px}}
+
+</style>
+</head>
+<body>
+<nav><div class="in"><a class="brand" href="../index.html">João Lucas Rodrigues</a><a class="back" href="../index.html#trabalhos">Voltar ao portfólio</a></div></nav>
+<header class="top"><div class="in">
+  <div class="label">Estudo · Direito fiscal</div>
+  <h1>A cláusula geral antiabuso no direito fiscal português após a Diretiva ATAD</h1>
+  <p class="lead">Entre a legalidade tributária e a substância económica: o art. 38.º, n.º 2, da LGT depois da Lei n.º 32/2019.</p>
+  <p class="meta">João Lucas de Almeida Rodrigues · novembro de 2026</p>
+  <nav class="toc" aria-label="Secções do estudo" style="all:unset;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px"><a href="#resumo">Resumo</a><a href="#1-introduo">Introdução</a><a href="#2-evoluo-histrica-da-cgaa-em-portugal">Evolução histórica da CGAA em Portugal</a><a href="#3-fundamentos-constitucionais">Fundamentos constitucionais</a><a href="#4-o-enquadramento-europeu-o-artigo-6-da-">O enquadramento europeu: o artigo 6.º da ATAD e a jurisprudência do TJUE</a><a href="#5-anlise-dogmtica-dos-elementos-do-artig">Análise dogmática dos elementos do artigo 38.º, n.º 2, da LGT</a><a href="#6-o-procedimento-do-artigo-63-do-cppt-e-">O procedimento do artigo 63.º do CPPT e o ónus da prova</a><a href="#7-jurisprudncia-nacional-e-problemas-em-">Jurisprudência nacional e problemas em aberto</a><a href="#8-concluses">Conclusões</a></nav>
+</div></header>
+<main>
+<article class="card">
+<h2 id="resumo">Resumo</h2>
+<p>O presente trabalho sustenta que a reformulação da cláusula geral antiabuso (CGAA) pela Lei n.º 32/2019, de 3 de maio, alargou o seu alcance material sem alterar o equilíbrio essencial do instituto: a Autoridade Tributária (AT) continua obrigada a demonstrar, através de procedimento próprio, todos os elementos do abuso. Analisa-se a evolução histórica do artigo 38.º, n.º 2, da Lei Geral Tributária (LGT), os seus fundamentos constitucionais, a influência do artigo 6.º da Diretiva (UE) 2016/1164 (ATAD) e da jurisprudência do Tribunal de Justiça da União Europeia (TJUE), os elementos dogmáticos da norma e o procedimento do artigo 63.º do Código de Procedimento e de Processo Tributário (CPPT). Conclui-se que o critério da "genuinidade" e a fórmula "uma das finalidades principais" exigem uma interpretação conforme à Constituição e ao direito da União, que impeça a CGAA de se converter numa licença geral de requalificação económica.</p>
+<p><strong>Palavras-chave:</strong> cláusula geral antiabuso; planeamento fiscal; elisão fiscal; Diretiva ATAD; legalidade tributária; substância económica.</p>
+<h3>Abstract</h3>
+<p>This paper argues that the reshaping of the Portuguese general anti-avoidance rule (GAAR) by Law 32/2019 broadened its material scope without upsetting the core balance of the institution: the Tax Authority still bears the burden of proving every element of abuse through a dedicated procedure. It examines the history of Article 38(2) of the General Tax Law, its constitutional grounds, the influence of Article 6 of the Anti-Tax Avoidance Directive and of CJEU case law, the dogmatic elements of the rule and the procedure under Article 63 of the Tax Procedure Code. It concludes that the "non-genuine arrangement" test and the "one of the main purposes" wording call for an interpretation consistent with the Constitution and EU law.</p>
+<p><strong>Keywords:</strong> general anti-avoidance rule; tax planning; tax avoidance; ATAD; legality principle; economic substance.</p>
+<h2 id="1-introduo">1. Introdução</h2>
+<p>A fronteira entre o planeamento fiscal legítimo e a elisão fiscal é uma das questões mais difíceis do Direito Fiscal contemporâneo. De um lado está a liberdade de gestão fiscal: o contribuinte pode escolher, entre as formas jurídicas lícitas, a menos onerosa. Do outro lado está o interesse público em que a tributação acompanhe a capacidade contributiva real, e não a aparência formal das operações.</p>
+<p>A elisão (ou evasão lícita, <em>tax avoidance</em>) distingue-se da fraude e da evasão ilícita. Na elisão não há violação direta da norma de incidência nem ocultação de factos: há um contorno da lei, em que o contribuinte recorre a formas jurídicas anómalas para atingir um resultado económico equivalente ao tributado, escapando ao imposto ou reduzindo-o. A resposta clássica dos ordenamentos a este fenómeno é dupla: cláusulas específicas antiabuso (CEAA), dirigidas a esquemas conhecidos, e uma cláusula geral, que funciona como norma de fecho.</p>
+<p>Em Portugal, a cláusula geral encontra-se no artigo 38.º, n.º 2, da LGT. A Lei n.º 32/2019, de 3 de maio, que transpôs a Diretiva (UE) 2016/1164 do Conselho, de 12 de julho de 2016 (ATAD), deu-lhe nova redação, aditou os n.ºs 3 a 6 e reformou o procedimento do artigo 63.º do CPPT. Mais de seis anos depois, a jurisprudência dos tribunais tributários e arbitrais começa a confrontar-se com a nova redação, o que torna oportuno um balanço.</p>
+<p><strong>Problema e tese.</strong> A questão central deste trabalho é saber se a nova CGAA representa uma rutura com o modelo anterior ou apenas a sua reformulação em linguagem europeia. Sustenta-se a segunda hipótese, com uma ressalva: o alargamento do elemento intelectual ("uma das finalidades principais") e a introdução do critério da "genuinidade" criam riscos de aplicação expansiva, que só uma leitura conforme à Constituição e ao direito da União consegue conter.</p>
+<p><strong>Delimitação.</strong> O estudo incide sobre a cláusula geral do artigo 38.º, n.º 2, da LGT e o seu procedimento de aplicação. Não se analisam em pormenor as cláusulas específicas (por exemplo, o artigo 73.º, n.º 10, do Código do IRC, sobre o regime de neutralidade nas reestruturações), nem a simulação fiscal do artigo 39.º da LGT, senão na medida necessária para delimitar o objeto.</p>
+<p><strong>Metodologia e plano.</strong> Adota-se uma metodologia dogmática e jurisprudencial. O trabalho percorre, sucessivamente, a evolução histórica da norma (2), os seus fundamentos constitucionais (3), o enquadramento europeu (4), a análise dos seus elementos (5), o procedimento e o ónus da prova (6) e a jurisprudência nacional e os problemas em aberto (7), terminando com as conclusões (8).</p>
+<h2 id="2-evoluo-histrica-da-cgaa-em-portugal">2. Evolução histórica da CGAA em Portugal</h2>
+<p>A CGAA portuguesa conheceu três redações, e cada uma refletiu um compromisso diferente entre segurança jurídica e eficácia no combate à elisão. A LGT, aprovada pelo Decreto-Lei n.º 398/98, de 17 de dezembro, não continha na sua versão originária uma cláusula geral: o legislador hesitou perante as objeções de inconstitucionalidade fundadas no princípio da legalidade.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Redação</th>
+<th>Diploma</th>
+<th>Traços essenciais</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.ª (1999)</td>
+<td>Lei n.º 100/99, de 26 de julho</td>
+<td>Aditou o n.º 2 ao art. 38.º; atos ou negócios "essencial ou principalmente" dirigidos à redução ou eliminação de impostos; formulação ampla, sem referência a meios artificiosos</td>
+</tr>
+<tr>
+<td>2.ª (2000)</td>
+<td>Lei n.º 30-G/2000, de 29 de dezembro</td>
+<td>Exigência de "meios artificiosos ou fraudulentos" e de "abuso das formas jurídicas"; comparação com factos de idêntico fim económico; tributação segundo as normas aplicáveis na ausência desses meios</td>
+</tr>
+<tr>
+<td>3.ª (2019)</td>
+<td>Lei n.º 32/2019, de 3 de maio</td>
+<td>"Construções ou séries de construções" com abuso das formas jurídicas ou "não genuínas"; finalidade principal ou "uma das finalidades principais"; vantagem contrária ao objeto ou finalidade do direito fiscal; aditamento dos n.ºs 3 a 6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A redação de 1999.</strong> A primeira versão assentava quase exclusivamente na finalidade fiscal do negócio. A doutrina criticou-a por ser demasiado aberta e por abrir caminho a uma tributação por analogia, dificilmente compatível com o artigo 103.º, n.º 2, da Constituição.</p>
+<p><strong>A redação de 2000.</strong> A Lei do Orçamento do Estado para 2001 densificou a norma com elementos objetivos: a artificiosidade dos meios e o abuso das formas jurídicas. Foi sobre esta redação que a doutrina portuguesa construiu a análise da CGAA em cinco elementos (meio, resultado, intelectual, normativo e sancionatório), sistematizada sobretudo por Gustavo Lopes Courinha. Em paralelo, a Lei n.º 64-B/2011, de 30 de dezembro, reformou o procedimento do artigo 63.º do CPPT.</p>
+<p><strong>A redação de 2019.</strong> A transposição da ATAD trouxe uma linguagem de matriz europeia. O conceito de "construção" substituiu o de "atos ou negócios"; surgiu, como alternativa ao abuso de formas, a ideia de construção "não genuína", definida no n.º 3 como a que não é realizada por razões económicas válidas que reflitam a substância económica. Os n.ºs 4 e 5 resolveram a velha questão da aplicação da CGAA em situações de retenção na fonte liberatória, e o n.º 6 introduziu uma majoração de 15 pontos percentuais nos juros compensatórios.</p>
+<p>Importa notar que a ATAD se dirige ao imposto sobre o rendimento das sociedades. O legislador português optou, porém, por uma transposição "transversal": a nova CGAA aplica-se a todos os tributos e a todos os contribuintes, incluindo pessoas singulares, o que amplia o alcance prático das questões aqui tratadas.</p>
+<h2 id="3-fundamentos-constitucionais">3. Fundamentos constitucionais</h2>
+<p>A legitimidade constitucional da CGAA resulta de uma ponderação entre o princípio da legalidade fiscal e o princípio da igualdade tributária, aferida pela capacidade contributiva. Nenhum dos dois princípios é absoluto, e a cláusula só é válida enquanto se mantiver como instrumento de interpretação teleológica das normas de incidência, e não como fonte autónoma de tributação.</p>
+<h3>3.1. Legalidade e tipicidade</h3>
+<p>O artigo 103.º, n.º 2, da Constituição da República Portuguesa (CRP) reserva à lei a criação dos impostos e a definição dos seus elementos essenciais, entre os quais a incidência. Durante décadas, a doutrina deduziu daqui uma proibição de analogia na integração das normas de incidência, hoje expressa no artigo 11.º, n.º 4, da LGT. A objeção à CGAA é evidente: ao tributar um facto que não preenche a hipótese legal, a AT parece estender a norma a casos não previstos.</p>
+<p>A resposta dominante, desenvolvida em Portugal por J. L. Saldanha Sanches, é que a CGAA não cria um novo facto tributário. Ela autoriza, mediante pressupostos legalmente tipificados e um procedimento próprio, a aplicação da norma de incidência cuja <em>ratio</em> foi contornada. A tipicidade é assegurada pela própria CGAA, que é lei formal e define os seus elementos. Além disso, o artigo 11.º, n.º 3, da LGT manda atender, persistindo dúvida, à substância económica dos factos tributários.</p>
+<h3>3.2. Igualdade e capacidade contributiva</h3>
+<p>Os artigos 13.º e 104.º da CRP impõem que contribuintes com igual capacidade contributiva suportem igual carga fiscal. A elisão produz uma desigualdade material: quem dispõe de meios para montar construções artificiosas paga menos do que quem realiza diretamente a operação tributada, com o mesmo resultado económico. Nesta perspetiva, a CGAA é não só admitida como reclamada pela Constituição fiscal.</p>
+<h3>3.3. Liberdade de gestão fiscal e segurança jurídica</h3>
+<p>A liberdade de iniciativa económica (artigo 61.º da CRP) e a autonomia privada incluem a liberdade de escolher a via fiscalmente menos onerosa. Esta liberdade não é ilimitada: termina onde a escolha deixa de ser uma opção entre alternativas que o legislador quis igualmente admitir e passa a ser uma manipulação das formas para frustrar a finalidade da lei. Uma opção expressamente oferecida pelo sistema, como um benefício fiscal ou um regime de neutralidade, não é abusiva por si só.</p>
+<p>A segurança jurídica e a proteção da confiança (artigo 2.º da CRP) reforçam estas exigências. Delas decorrem três limites relevantes: a proibição de aplicação retroativa da nova redação (artigo 103.º, n.º 3, da CRP); o dever de fundamentação reforçada (artigo 268.º, n.º 3, da CRP); e a garantia de um procedimento contraditório prévio à liquidação.</p>
+<h2 id="4-o-enquadramento-europeu-o-artigo-6-da-">4. O enquadramento europeu: o artigo 6.º da ATAD e a jurisprudência do TJUE</h2>
+<p>A nova CGAA não pode ser interpretada isoladamente: na parte em que transpõe a ATAD, vale o dever de interpretação conforme ao direito da União, e o conceito de abuso nela acolhido é tributário de duas décadas de jurisprudência do TJUE.</p>
+<h3>4.1. O artigo 6.º da ATAD</h3>
+<p>A Diretiva (UE) 2016/1164 nasceu no contexto do projeto BEPS da OCDE e do G20. O seu artigo 6.º obriga os Estados-Membros a ignorar, para efeitos do imposto sobre as sociedades, as construções que, tendo como finalidade principal ou uma das finalidades principais obter uma vantagem fiscal que frustre o objeto ou a finalidade do direito aplicável, não sejam genuínas atendendo a todos os factos e circunstâncias. Uma construção não é genuína na medida em que não seja posta em prática por razões comerciais válidas que reflitam a realidade económica. O prazo de transposição terminou a 31 de dezembro de 2018.</p>
+<p>Dois traços merecem destaque. Primeiro, a ATAD é uma diretiva de harmonização mínima: o seu artigo 3.º permite disposições nacionais que assegurem um nível de proteção mais elevado das bases tributáveis. Segundo, no texto europeu os requisitos são cumulativos: finalidade fiscal principal e falta de genuinidade.</p>
+<p>O legislador português afastou-se deste segundo traço. O artigo 38.º, n.º 2, da LGT refere construções realizadas "com abuso das formas jurídicas <em>ou</em> que não sejam genuínas", configurando o abuso de formas e a falta de genuinidade como elementos alternativos. A opção é admissível à luz do artigo 3.º da ATAD, mas alarga o perímetro da norma face ao padrão europeu e deve ser lida com cautela.</p>
+<h3>4.2. A proibição de práticas abusivas na jurisprudência do TJUE</h3>
+<p>O conceito europeu de abuso foi construído de forma progressiva:</p>
+<ul>
+<li><strong>Emsland-Stärke</strong> (C-110/99, 14.12.2000): a verificação de uma prática abusiva exige um elemento objetivo (o objetivo da regulamentação não foi alcançado, apesar do respeito formal das condições) e um elemento subjetivo (a vontade de obter uma vantagem criando artificialmente as condições exigidas).</li>
+<li><strong>Halifax</strong> (C-255/02, 21.2.2006): transpõe o teste para o IVA; há abuso quando as operações conferem uma vantagem contrária ao objetivo das disposições e têm como finalidade essencial a obtenção dessa vantagem.</li>
+<li><strong>Cadbury Schweppes</strong> (C-196/04, 12.9.2006): no domínio da tributação direta, as restrições às liberdades fundamentais só se justificam perante "montagens puramente artificiais", desprovidas de realidade económica.</li>
+<li><strong>Eqiom</strong> (C-6/16, 7.9.2017): uma presunção geral de fraude ou abuso, que dispense a AT de uma análise caso a caso, é incompatível com o direito da União.</li>
+<li><strong>Casos dinamarqueses</strong>, <em>N Luxembourg 1 e o.</em> (C-115/16 e apensos) e <em>T Danmark e Y Denmark</em> (C-116/16 e C-117/16), ambos de 26.2.2019: a proibição de práticas abusivas é um princípio geral do direito da União, que os Estados devem aplicar mesmo na falta de norma nacional específica; o Tribunal enumera indícios de artificialidade, como sociedades interpostas sem atividade económica efetiva que reencaminham rapidamente os rendimentos recebidos.</li>
+</ul>
+<p>Desta jurisprudência retiram-se três lições para a interpretação da CGAA nacional. A artificialidade é o núcleo do abuso, e não a mera motivação fiscal. A apreciação deve ser concreta e global, "tendo em conta todos os factos e circunstâncias". E a consequência do abuso é a reposição da situação que existiria sem a construção, e não uma sanção.</p>
+<h2 id="5-anlise-dogmtica-dos-elementos-do-artig">5. Análise dogmática dos elementos do artigo 38.º, n.º 2, da LGT</h2>
+<p>A decomposição da CGAA em cinco elementos, consolidada pela doutrina e pela jurisprudência na vigência da redação de 2000, mantém utilidade após 2019, desde que cada elemento seja relido à luz da nova letra. Os elementos são cumulativos: a falta de qualquer um deles impede a desconsideração.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Redação de 2000</th>
+<th>Redação de 2019</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Meio</td>
+<td>Atos ou negócios com meios artificiosos ou fraudulentos e abuso das formas jurídicas</td>
+<td>Construções ou séries de construções com abuso das formas jurídicas ou não genuínas</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Redução, eliminação ou diferimento de impostos, ou vantagens fiscais não alcançáveis de outro modo</td>
+<td>Obtenção de uma vantagem fiscal</td>
+</tr>
+<tr>
+<td>Intelectual</td>
+<td>Atos "essencial ou principalmente" dirigidos à vantagem</td>
+<td>Finalidade principal ou uma das finalidades principais</td>
+</tr>
+<tr>
+<td>Normativo</td>
+<td>Implícito na comparação com factos de idêntico fim económico</td>
+<td>Expresso: vantagem que frustra o objeto ou a finalidade do direito fiscal aplicável</td>
+</tr>
+<tr>
+<td>Sancionatório</td>
+<td>Tributação segundo as normas aplicáveis na ausência dos meios</td>
+<td>Desconsideração e tributação segundo a substância económica; juros compensatórios majorados (n.º 6)</td>
+</tr>
+</tbody>
+</table></div>
+<h3>5.1. Elemento meio: abuso de formas e falta de genuinidade</h3>
+<p>O conceito de "construção" é deliberadamente amplo: abrange um ato, um negócio, uma estrutura societária ou uma sequência de etapas, e o n.º 3, alínea b), admite que uma construção seja composta por mais de uma etapa ou parte. Isto permite à AT apreciar o conjunto (<em>step transaction</em>), evitando que cada passo, isoladamente lícito e plausível, oculte o desenho global.</p>
+<p>O abuso das formas jurídicas traduz-se na utilização de uma forma desajustada à sua função típica, anómala ou desproporcionada ao fim económico prosseguido. A desaparecida referência a "meios artificiosos ou fraudulentos" não elimina esta exigência: a anomalia continua a ser o critério de identificação do abuso.</p>
+<p>A falta de genuinidade, definida no n.º 3, alínea a), é a novidade mais delicada. Uma leitura literal poderia considerar não genuína qualquer construção cuja única ou principal razão seja fiscal, o que fundiria o elemento meio com o elemento intelectual. Essa leitura deve ser rejeitada: em coerência com Cadbury Schweppes e com os casos dinamarqueses, a falta de genuinidade deve significar artificialidade objetiva, isto é, discrepância entre a forma adotada e a realidade económica subjacente, aferida por elementos como substância, risco, funções e meios.</p>
+<h3>5.2. Elemento resultado: a vantagem fiscal</h3>
+<p>A vantagem fiscal consiste na redução, eliminação ou diferimento de um imposto, ou na obtenção de um benefício, face ao que resultaria da alternativa "normal". A sua determinação exige sempre um termo de comparação: a AT deve identificar uma alternativa economicamente equivalente que seria tributada de forma mais gravosa. Uma alternativa hipotética sem equivalência económica real não serve de padrão.</p>
+<h3>5.3. Elemento intelectual: a finalidade fiscal</h3>
+<p>A passagem de "essencial ou principalmente" para "a finalidade principal ou uma das finalidades principais" é a alteração com maior potencial expansivo. Em teoria, basta agora que a poupança fiscal seja um dos motivos relevantes, mesmo que coexista com razões económicas genuínas. A finalidade deve ser aferida objetivamente, a partir das circunstâncias, e não pela investigação da vontade psicológica do contribuinte.</p>
+<p>O risco de excesso é, contudo, contido pela estrutura cumulativa da norma. Se a construção tiver razões económicas válidas que reflitam a substância económica, não falha o elemento intelectual, falha antes o elemento meio. Assim, o alargamento da finalidade só tem efeito prático quando houver, simultaneamente, anomalia formal ou artificialidade.</p>
+<h3>5.4. Elemento normativo: a frustração do objeto ou finalidade do direito fiscal</h3>
+<p>O elemento normativo é o verdadeiro critério de distinção entre planeamento legítimo e abuso. Não basta haver vantagem fiscal pretendida: é necessário que essa vantagem contrarie a <em>ratio</em> das normas aplicáveis. Quando o legislador oferece deliberadamente uma opção, como um benefício fiscal, um regime de neutralidade ou a escolha entre formas societárias, o seu aproveitamento não frustra o sistema, salvo se as condições do regime forem criadas artificialmente.</p>
+<p>Ao explicitar este elemento, a redação de 2019 reforça as garantias do contribuinte. A AT não pode tratar o elemento normativo como mera consequência do elemento meio: deve identificar a norma cujo propósito foi frustrado e demonstrar porquê.</p>
+<h3>5.5. Elemento sancionatório: desconsideração e tributação segundo a substância</h3>
+<p>A consequência da CGAA é a ineficácia fiscal da construção, e não a sua invalidade civil: entre as partes, os negócios mantêm-se válidos. A tributação faz-se segundo as normas aplicáveis à substância económica, que a AT deve identificar, e não segundo um cenário fiscalmente mais gravoso escolhido livremente. A AT pode neutralizar a vantagem, mas não pode selecionar os efeitos que lhe sejam favoráveis e ignorar os restantes.</p>
+<p>A majoração de 15 pontos percentuais nos juros compensatórios (n.º 6) suscita dúvidas de proporcionalidade. Os juros compensatórios têm natureza indemnizatória, e uma majoração automática, ligada à qualificação abusiva e não a qualquer juízo de culpa, aproxima-os de uma sanção. Isto contraria o entendimento europeu de que a consequência do abuso é a reposição, e não a punição.</p>
+<h3>5.6. A CGAA e a substituição tributária (n.ºs 4 e 5)</h3>
+<p>Os n.ºs 4 e 5 responderam a uma divergência na jurisprudência arbitral sobre a oponibilidade da CGAA ao substituto tributário. Quando a construção resulte na não aplicação ou na redução de retenção na fonte a título definitivo, a vantagem considera-se produzida na esfera do beneficiário do rendimento. O substituto só responde, nos termos gerais, se tinha ou devia ter conhecimento da construção, o que a AT tem de demonstrar.</p>
+<h2 id="6-o-procedimento-do-artigo-63-do-cppt-e-">6. O procedimento do artigo 63.º do CPPT e o ónus da prova</h2>
+<p>A CGAA só pode ser aplicada através do procedimento especial do artigo 63.º do CPPT, que funciona como garantia procedimental compensatória da abertura material da norma. Uma liquidação fundada na CGAA sem este procedimento é ilegal, mesmo que os seus pressupostos materiais se verifiquem.</p>
+<h3>6.1. Tramitação</h3>
+<p>Na redação da Lei n.º 32/2019, o procedimento desenvolve-se nas seguintes fases:</p>
+<ol>
+<li><strong>Procedimento de inspeção</strong>, no qual a AT recolhe os elementos de facto. Se pretender responsabilizar o substituto tributário (artigo 38.º, n.º 5, da LGT), a inspeção tem de abranger o beneficiário do rendimento e o substituto.</li>
+<li><strong>Projeto de decisão fundamentado</strong> (n.º 3), que deve descrever a construção abusiva ou não genuína, demonstrar a finalidade fiscal principal e a contrariedade ao objeto do direito fiscal, e identificar os atos que correspondem à substância económica e as normas de incidência aplicáveis.</li>
+<li><strong>Audição prévia</strong> do contribuinte, no prazo de 30 dias a contar da notificação do projeto, durante o qual pode apresentar as provas que entender (n.ºs 4 a 6).</li>
+<li><strong>Autorização prévia e obrigatória</strong> do dirigente máximo do serviço, ou de quem tenha delegação, após a audição (n.º 7).</li>
+<li><strong>Liquidação</strong> do tributo de acordo com a substância económica.</li>
+<li><strong>Reclamação graciosa necessária</strong>, que precede obrigatoriamente a impugnação judicial (n.º 11), seguida de impugnação judicial ou de pedido de pronúncia arbitral.</li>
+</ol>
+<p>A lei consagra ainda um limite de segurança jurídica: a CGAA não pode ser aplicada se o contribuinte tiver pedido uma informação vinculativa sobre os factos em causa e a AT não tiver respondido no prazo de 150 dias (n.º 8). A revogação do antigo prazo especial para iniciar o procedimento deixou a CGAA sujeita ao prazo geral de caducidade do direito à liquidação (artigo 45.º da LGT).</p>
+<h3>6.2. A reclamação graciosa necessária</h3>
+<p>A exigência de reclamação graciosa prévia é uma das inovações de 2019. O seu propósito é permitir à AT reapreciar uma decisão tecnicamente complexa antes da fase contenciosa. O risco é que a reclamação sirva para completar <em>a posteriori</em> uma fundamentação deficiente, o que a jurisprudência arbitral tem recusado: a fundamentação relevante é a contemporânea do ato, e a sua ampliação na decisão da reclamação não sana o vício.</p>
+<h3>6.3. O ónus da prova</h3>
+<p>Nos termos do artigo 74.º, n.º 1, da LGT, o ónus da prova dos factos constitutivos dos direitos da AT recai sobre esta. Os pressupostos da CGAA são factos constitutivos do direito à liquidação corrigida, pelo que cabe à AT prová-los, todos e cada um. A Lei n.º 32/2019 não inverteu este ónus, e a sua introdução estaria, de resto, em tensão com a proibição europeia de presunções gerais de abuso afirmada no acórdão Eqiom.</p>
+<p>Na prática, porém, a prova do elemento intelectual faz-se sobretudo por indícios objetivos: a sequência temporal das operações, a ausência de atividade das entidades interpostas, a circularidade dos fluxos financeiros e o seu caráter anómalo face às práticas de mercado. Perante esses indícios, o contribuinte tem interesse em demonstrar as razões económicas válidas da construção. Trata-se de um ónus de contraprova, e não de uma inversão do ónus legal.</p>
+<h2 id="7-jurisprudncia-nacional-e-problemas-em-">7. Jurisprudência nacional e problemas em aberto</h2>
+<p>A jurisprudência portuguesa sobre a CGAA é, no essencial, garantista: os tribunais tributários e arbitrais têm anulado liquidações sempre que a AT não demonstra, de forma autónoma e fundamentada, cada um dos elementos da cláusula. A maioria dos casos decididos até hoje respeita ainda a factos anteriores a 2019, o que limita o conhecimento sobre a aplicação efetiva da nova redação.</p>
+<h3>7.1. Linhas jurisprudenciais</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Decisão</th>
+<th>Questão</th>
+<th>Sentido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAAD, proc. 20/2022-T, de 14.2.2023</td>
+<td>Aplicação no tempo da Lei n.º 32/2019; fundamentação na reclamação; ónus da prova</td>
+<td>A nova redação desenvolve normas de incidência e só vale para o futuro (art. 12.º LGT e art. 103.º, n.º 3, CRP); a AT não cumpriu o ónus da prova, que manteria mesmo à luz da lei nova</td>
+</tr>
+<tr>
+<td>CAAD, proc. 173/2015-T, de 4.11.2015</td>
+<td>Requalificação de mútuos entre partes relacionadas como distribuição de dividendos</td>
+<td>CGAA aplicada, perante valores e negócios anómalos</td>
+</tr>
+<tr>
+<td>CAAD, proc. 377/2014-T, de 22.5.2015</td>
+<td>Autonomia do elemento normativo</td>
+<td>Decisão criticada pela doutrina por deduzir o elemento normativo do elemento meio</td>
+</tr>
+<tr>
+<td>TCA Sul, proc. 77/09.3BERS, de 24.2.2022</td>
+<td>Demonstração dos pressupostos pela AT</td>
+<td>Exigência de prova clara de todos os pressupostos do art. 38.º, n.º 2, da LGT e do art. 63.º do CPPT</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os casos de distribuição encoberta de lucros e de operações entre partes relacionadas mostram uma articulação importante. O princípio da plena concorrência (artigo 63.º do Código do IRC) funciona como primeiro crivo: se a operação se afasta das condições de mercado, a correção pode fazer-se pelos preços de transferência, sem necessidade de recorrer à CGAA. A cláusula geral deve ficar reservada às situações que nenhuma norma específica alcança.</p>
+<p>No plano constitucional, continuam a ser suscitadas perante o Supremo Tribunal Administrativo questões de inconstitucionalidade da CGAA na redação de 2000, fundadas nos princípios da legalidade e da tipicidade. A sua persistência confirma que o debate dogmático não está encerrado.</p>
+<h3>7.2. Problemas em aberto</h3>
+<p><strong>a) Aplicação no tempo.</strong> A posição arbitral, segundo a qual a nova redação só se aplica a factos posteriores à sua entrada em vigor, é a mais conforme ao artigo 103.º, n.º 3, da CRP. A CGAA integra o regime de incidência e não é mera norma procedimental. Já as regras puramente procedimentais do artigo 63.º do CPPT podem aplicar-se aos procedimentos iniciados depois de 2019, desde que não diminuam garantias.</p>
+<p><strong>b) Genuinidade e finalidade.</strong> Se a falta de genuinidade for entendida como mera ausência de razões extrafiscais, os elementos meio e intelectual confundem-se e a CGAA passa a operar quase só com base na motivação fiscal. Defende-se, como acima, uma leitura objetiva, centrada na artificialidade económica.</p>
+<p><strong>c) Relação com as cláusulas específicas.</strong> Discute-se se a existência de uma CEAA aplicável afasta a cláusula geral. A resposta mais coerente é a da subsidiariedade: quando o legislador regulou especificamente um tipo de esquema, definindo os seus pressupostos e consequências, a AT não deve contornar esse regime por via da norma geral, sob pena de esvaziar a escolha legislativa.</p>
+<p><strong>d) Transposição transversal.</strong> A ATAD visa o IRC, mas a CGAA nacional aplica-se ao IRS, ao IVA, ao IMT e aos demais tributos. Nestes domínios não harmonizados, coloca-se a questão de saber se o TJUE é competente para interpretar a norma. Na linha do acórdão <em>Leur-Bloem</em> (C-28/95, 17.7.1997), existe interesse da União numa interpretação uniforme quando o legislador nacional decide aplicar a mesma solução a situações internas, o que favorece a extensão dos critérios europeus a toda a CGAA.</p>
+<p><strong>e) Majoração dos juros compensatórios.</strong> A majoração automática de 15 pontos percentuais, sem juízo de culpa, carece de uma leitura restritiva ou de reponderação legislativa, à luz do princípio da proporcionalidade e da natureza não sancionatória da consequência do abuso.</p>
+<h2 id="8-concluses">8. Conclusões</h2>
+<ol>
+<li>A CGAA é constitucionalmente legítima enquanto instrumento de realização da igualdade e da capacidade contributiva, desde que permaneça uma norma de interpretação teleológica das normas de incidência e não uma fonte autónoma de tributação.</li>
+<li>A Lei n.º 32/2019 reformulou a CGAA em linguagem europeia, mas não rompeu com o modelo anterior. A estrutura em cinco elementos cumulativos mantém validade dogmática e operativa.</li>
+<li>Ao configurar o abuso de formas e a falta de genuinidade como alternativos, e ao estender a norma a todos os tributos, o legislador português foi além do padrão mínimo da ATAD. Essa opção é permitida pelo artigo 3.º da Diretiva, mas impõe uma interpretação restritiva.</li>
+<li>A "falta de genuinidade" deve ser lida como artificialidade económica objetiva, em coerência com a jurisprudência do TJUE, e não como simples ausência de motivação extrafiscal.</li>
+<li>O alargamento do elemento intelectual ("uma das finalidades principais") só produz efeitos práticos quando coexistir com anomalia formal ou artificialidade, e o elemento normativo, agora expresso, é o critério decisivo de distinção entre planeamento legítimo e abuso.</li>
+<li>O ónus da prova de todos os pressupostos continua a recair sobre a AT, que deve fundamentá-los no projeto de decisão e não <em>a posteriori</em>. Presunções gerais de abuso são incompatíveis com o direito da União.</li>
+<li>A nova redação não se aplica a factos anteriores à sua entrada em vigor, por força da proibição constitucional de retroatividade fiscal.</li>
+<li>A majoração automática dos juros compensatórios é o ponto mais frágil do regime e justifica uma reponderação legislativa.</li>
+</ol>
+<p>Em síntese, a CGAA de 2019 é mais ampla na letra, mas o seu alcance real depende, como antes, da disciplina procedimental e probatória imposta à AT e do rigor dos tribunais na exigência de cada um dos seus elementos.</p>
+<h2 id="bibliografia-e-jurisprudncia-citada">Bibliografia e jurisprudência citada</h2>
+<h3>Legislação</h3>
+<ul>
+<li>Constituição da República Portuguesa, artigos 2.º, 13.º, 61.º, 103.º, 104.º e 268.º.</li>
+<li>Lei Geral Tributária, aprovada pelo Decreto-Lei n.º 398/98, de 17 de dezembro, em especial os artigos 11.º, 12.º, 38.º, 45.º e 74.º (<a href="https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/lgt/Pages/lgt38.aspx">art. 38.º, Portal das Finanças</a>).</li>
+<li>Código de Procedimento e de Processo Tributário, artigo 63.º (<a href="https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cppt/Pages/cppt63.aspx">Portal das Finanças</a>).</li>
+<li>Lei n.º 100/99, de 26 de julho; Lei n.º 30-G/2000, de 29 de dezembro; Lei n.º 64-B/2011, de 30 de dezembro; Lei n.º 32/2019, de 3 de maio.</li>
+<li>Diretiva (UE) 2016/1164 do Conselho, de 12 de julho de 2016 (ATAD), artigos 3.º e 6.º.</li>
+</ul>
+<h3>Doutrina</h3>
+<ul>
+<li>COURINHA, Gustavo Lopes, <em>A Cláusula Geral Anti-Abuso no Direito Tributário. Contributos para a sua Compreensão</em>, Coimbra, Almedina, 2004.</li>
+<li>SANCHES, J. L. Saldanha, <em>Os Limites do Planeamento Fiscal. Substance and Form no Direito Fiscal Português, Comunitário e Internacional</em>, Coimbra, Coimbra Editora, 2006.</li>
+<li>NABAIS, José Casalta, <em>Direito Fiscal</em>, Coimbra, Almedina (edição mais recente).</li>
+<li>DOURADO, Ana Paula, <em>Direito Fiscal. Lições</em>, Coimbra, Almedina (edição mais recente).</li>
+<li>VASQUES, Sérgio, <em>Manual de Direito Fiscal</em>, Coimbra, Almedina (edição mais recente).</li>
+<li>SANTIAGO, Bruno / FERNANDES, João Miguel, "A nova cláusula geral antiabuso", <em>Cadernos de Justiça Tributária</em>, n.º 30 (<a href="https://www.mlgts.pt/xms/files/site_2018/publicacoes/2021/A_nova_clausula_geral_antiabuso_Cadernos_de_Justica_Tributaria.pdf">PDF</a>).</li>
+<li>TAVARES, Tomás Cantista, "Nova redação e novo contencioso da cláusula geral anti-abuso no direito fiscal".</li>
+<li>CORREIA, Ana Isabel / BORGES, Ricardo da Palma, "A Cláusula Geral Anti-Abuso. Comentário à Decisão no Processo Arbitral n.º 20/2022-T", <em>Revista Electrónica de Fiscalidade da AFP</em>, ano VI, n.º 1, 2025 (<a href="https://www.afp.pt/content/revista_fiscalidade/ano_6/2025/1/revafp-ano-vi-n1-cgaa-caad_rpborges-aicorreia.pdf">PDF</a>).</li>
+<li>OGANDO, José Avilez, "Notas breves sobre a distribuição encoberta de dividendos como caso de aplicação da cláusula geral antiabuso", <em>Cadernos de Justiça Tributária</em>, n.º 39 (<a href="https://run.unl.pt/bitstream/10362/187539/1/3-cjt_39_Jos_Avilez_Ogando.pdf">PDF</a>).</li>
+</ul>
+<h3>Jurisprudência</h3>
+<p><strong>Tribunal de Justiça da União Europeia</strong></p>
+<ul>
+<li>Acórdão de 17.7.1997, <em>Leur-Bloem</em>, C-28/95.</li>
+<li>Acórdão de 14.12.2000, <em>Emsland-Stärke</em>, C-110/99.</li>
+<li>Acórdão de 21.2.2006, <em>Halifax</em>, C-255/02.</li>
+<li>Acórdão de 12.9.2006, <em>Cadbury Schweppes</em>, C-196/04.</li>
+<li>Acórdão de 7.9.2017, <em>Eqiom e Enka</em>, C-6/16.</li>
+<li>Acórdãos de 26.2.2019, <em>N Luxembourg 1 e o.</em>, C-115/16, C-118/16, C-119/16 e C-299/16, e <em>T Danmark e Y Denmark</em>, C-116/16 e C-117/16.</li>
+</ul>
+<p><strong>Tribunais nacionais e arbitragem tributária</strong></p>
+<ul>
+<li>CAAD, processo n.º 377/2014-T, decisão de 22.5.2015.</li>
+<li>CAAD, processo n.º 173/2015-T, decisão de 4.11.2015.</li>
+<li>CAAD, processo n.º 20/2022-T, decisão de 14.2.2023.</li>
+<li>TCA Sul, processo n.º 77/09.3BERS, acórdão de 24.2.2022 (<a href="https://vlex.pt/vid/acordao-n-77-09-1032049787">vLex</a>).</li>
+<li>STA, recurso de revista sobre a constitucionalidade do art. 38.º, n.º 2, da LGT na redação de 2000 (<a href="https://jurisprudencia.pt/acordao/336264/">jurisprudencia.pt</a>).</li>
+</ul>
+</article>
+</main>
+<footer><a href="../index.html#trabalhos">Ver outros trabalhos</a></footer>
+</body>
+</html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Lucas Rodrigues</title>
+<meta name="description" content="João Lucas de Almeida Rodrigues, jurista luso-brasileiro licenciado pela NOVA School of Law. Proteção de dados, compliance, legal tech e inteligência artificial.">
+<meta name="author" content="João Lucas de Almeida Rodrigues">
+<link rel="canonical" href="https://jlucasalmei7-code.github.io/portfolio/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="João Lucas Rodrigues · Jurista">
+<meta property="og:description" content="Jurista luso-brasileiro licenciado pela NOVA School of Law. Proteção de dados, compliance e inteligência artificial, com trabalhos práticos como um classificador do Regulamento da IA.">
+<meta property="og:url" content="https://jlucasalmei7-code.github.io/portfolio/">
+<meta property="og:image" content="https://jlucasalmei7-code.github.io/portfolio/img/face.jpg">
+<meta name="twitter:card" content="summary">
+<style>
+@font-face{font-family:"Inter";font-weight:300 550;font-display:swap;src:url(fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:551 800;font-display:swap;src:url(fonts/inter-700.woff2) format("woff2")}
+/* VOICE sóbrio e preciso: uma página de produto onde o produto é um jurista
+   IDEA um diploma legal que funciona como software: artigos, nota à margem e um painel de privacidade real
+   PICTURE documento legal tipografado com cláusula sublinhada, nota à margem e painel de consentimento que funciona
+   COLOUR branco puro e cinza claro; tinta quase preta; um azul de ligação; à noite, preto e grafite
+   TYPE Inter, alojada no próprio site, para títulos e texto
+   LAYOUT título centrado e curto, composição larga por baixo; bandas alternadas em grelha de 1120px; no telemóvel tudo empilha */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--alt:light-dark(#f5f5f7,#101012);--card:light-dark(#ffffff,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e2e2e7,#2c2c2e);--blue:light-dark(#0066cc,#2997ff);--tint:light-dark(#dbe9fb,#0d2a4a);--on:light-dark(#34c759,#30d158)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--alt)}
+h1,h2,h3{font-family:"Inter",system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px);font-weight:700;letter-spacing:-.035em}
+h2{font-size:clamp(32px,4.2vw,52px)}
+h3{font-size:21px;line-height:1.25;letter-spacing:-.015em}
+p{margin:0}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);line-height:1.5;max-width:40ch}
+.label{font-size:15px;font-weight:600;color:var(--blue);margin-bottom:12px}
+
+nav{position:sticky;top:0;z-index:10;height:52px;padding:0 max(5vw,16px);background:rgba(8,20,40,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:16px}
+.brand{font:600 16px "Inter",sans-serif;color:#fff;letter-spacing:-.01em;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.links{display:flex;gap:6px}
+.links a{color:#c9d4e4;font-size:13.5px;font-weight:500;padding:6px 14px;border-radius:999px;white-space:nowrap;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
+.links a:hover{color:#fff;text-decoration:none;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);box-shadow:0 0 0 3px rgba(80,150,255,.15)}
+.links a.on{background:#fff;color:#0c2244;border-color:#fff;box-shadow:0 4px 14px rgba(80,150,255,.35)}
+
+.hero{text-align:center;padding-bottom:clamp(40px,6vw,72px);color:#fff;background:radial-gradient(60% 50% at 50% 0%,rgba(80,150,255,.28),transparent 70%),radial-gradient(40% 40% at 85% 75%,rgba(120,170,255,.10),transparent 70%),linear-gradient(180deg,#081428 0%,#0c2244 55%,#10305c 100%)}
+.hero .lead{color:#b9c6da}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#cfe0ff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:6px 14px;border-radius:999px;margin-bottom:26px}
+.hero .eyebrow{padding:5px 16px 5px 5px;gap:10px;font-size:15px;color:#fff;white-space:nowrap;max-width:100%}
+.hero .eyebrow img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.3)}
+.hero .eyebrow span{color:#b9c6da}
+.hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:#30d158;box-shadow:0 0 0 3px rgba(48,209,88,.2);flex:none}
+.hero .btn.solid{background:#fff;color:#0c2244}
+.hero .btn.solid:hover{background:#e8eef8}
+.hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#8ec5ff,#d6e8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{max-width:14ch;margin:0 auto}
+.hero .lead{margin:22px auto 0;max-width:50ch}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-size:16px;font-weight:500;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{text-decoration:none}
+.btn.solid{background:var(--blue);color:#fff}
+.btn.solid:hover{background:color-mix(in srgb,var(--blue) 88%,#000)}
+.btn.ghost{color:var(--blue);background:transparent;box-shadow:inset 0 0 0 1px var(--blue)}
+
+.stage{margin-top:clamp(40px,6vw,64px);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);color:var(--ink);border-radius:28px;padding:clamp(20px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);text-align:left;align-items:stretch}
+.doc{background:var(--card);border-radius:18px;padding:clamp(22px,3vw,40px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.doc .head{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--soft);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.doc h3{font-size:clamp(22px,2.4vw,28px);margin:22px 0 6px}
+.art{font-weight:600;margin-top:22px}
+.art span{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.doc p{margin-top:10px;font-size:16px;line-height:1.6}
+.mark{background:linear-gradient(var(--tint),var(--tint)) no-repeat 0 0/0% 100%;padding:1px 2px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:hl 1.2s .6s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes hl{to{background-size:100% 100%}}
+.side{display:grid;gap:clamp(16px,2.4vw,28px);align-content:start}
+.note{background:var(--card);border-radius:18px;padding:22px;border-left:3px solid var(--blue)}
+.note small{display:block;font-size:13px;color:var(--blue);font-weight:600;margin-bottom:6px}
+.note p{font-size:15.5px}
+.panel{background:var(--card);border-radius:18px;padding:22px}
+.panel h3{font-size:17px;margin-bottom:6px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.row:first-of-type{border-top:0}
+.row em{display:block;font-style:normal;font-size:13px;color:var(--soft)}
+.sw{position:relative;width:51px;height:31px;flex:none;border-radius:999px;border:0;background:var(--line);cursor:pointer;transition:background .25s}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .25s cubic-bezier(.3,.7,.4,1)}
+.sw[aria-checked=true]{background:var(--on)}
+.sw[aria-checked=true]::after{transform:translateX(20px)}
+.sw:disabled{opacity:.55;cursor:default}
+.status{margin-top:12px;font-size:13.5px;color:var(--soft);min-height:3em}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat b{display:block;font:700 clamp(40px,5vw,60px)/1 "Inter",sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.stat span{display:block;margin-top:10px;color:var(--soft);font-size:15.5px;max-width:18ch}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,80px);align-items:start}
+.photo{border-radius:28px;overflow:hidden;aspect-ratio:1/1;background:var(--alt)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.split h2{margin-bottom:22px}
+.split .outro{margin-top:0}
+.split p{color:var(--soft)}
+.split p strong{color:var(--ink);font-weight:500}
+
+.intro{font-size:clamp(18px,1.6vw,20px);color:var(--ink);line-height:1.5;max-width:46ch}
+.sidecol{display:grid;gap:36px}
+@media(min-width:721px){.split .sidecol{position:sticky;top:84px}.split .photo{position:static}}
+.route{list-style:none;margin:0 0 0 6px;padding:0 0 0 28px;display:grid;gap:22px;position:relative}
+.route::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,color-mix(in srgb,var(--blue) 35%,var(--line)),var(--blue))}
+.route li{position:relative}
+.route li::before{content:"";position:absolute;left:-28px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--blue)}
+.route li:last-child::before{background:var(--blue);box-shadow:0 0 0 5px color-mix(in srgb,var(--blue) 20%,transparent)}
+.route .yr{display:block;font-size:13.5px;font-weight:600;color:var(--blue);font-variant-numeric:tabular-nums}
+.route b{display:block;font:600 19px/1.25 "Inter",sans-serif;letter-spacing:-.01em;margin-top:2px}
+.route span:last-child{display:block;color:var(--soft);font-size:14.5px;margin-top:3px;line-height:1.45}
+.traits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:30px 0 26px;border-top:1px solid var(--line)}
+.trait{padding:18px 0;border-bottom:1px solid var(--line)}
+.trait b{display:block;font:600 17px/1.3 "Inter",sans-serif;letter-spacing:-.01em}
+.split .trait p{margin-top:6px;font-size:15px;line-height:1.5;color:var(--soft)}
+@media(max-width:900px){.traits{grid-template-columns:minmax(0,1fr)}}
+.outro{color:var(--soft);max-width:52ch}
+.split .intro{color:var(--ink)}
+.story{display:grid;gap:16px;max-width:58ch}
+.split .story p{color:var(--soft)}
+.split .story p.intro{color:var(--ink);font-size:clamp(18px,1.6vw,20px);line-height:1.5}
+.sechead{margin-bottom:40px}
+.groups{display:grid;gap:48px}
+.group h3{font-size:15px;color:var(--soft);font-weight:600;letter-spacing:0;margin-bottom:8px;font-family:"Inter",sans-serif}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.tl .when{color:var(--soft);font-size:15px;white-space:nowrap;padding-top:2px;font-variant-numeric:tabular-nums}
+.tl b{display:block;font:600 19px/1.3 "Inter",sans-serif;letter-spacing:-.01em}
+.tl .where{color:var(--soft);font-size:15px;margin-top:2px}
+.tl p{margin-top:8px;font-size:16px;max-width:62ch}
+
+.feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:#000;color:#f5f5f7;border-radius:28px;overflow:hidden}
+.feature .txt{padding:clamp(28px,4vw,56px)}
+.feature .label{color:#2997ff}
+.feature h3{font-size:clamp(26px,3vw,36px);line-height:1.1;margin-bottom:16px}
+.feature p{color:#a1a1a6;font-size:16.5px}
+.feature .btn.ghost{color:#2997ff;box-shadow:inset 0 0 0 1px #2997ff;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--alt);color:var(--ink)}
+.feature .chips span{background:#1c1c1e;color:#f5f5f7}
+.cover{background:linear-gradient(160deg,#1c1c1e,#000);display:grid;place-items:center;padding:32px}
+.cover svg{width:min(100%,240px);height:auto}
+
+.mock{width:min(100%,340px);background:#1c1c1e;border:1px solid #2c2c2e;border-radius:18px;padding:20px;color:#f5f5f7;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.mprog{display:flex;gap:5px;margin-bottom:16px}.mprog i{flex:1;height:4px;border-radius:4px;background:#2997ff}
+.mcat{display:inline-block;background:#ff9f0a;color:#1d1d1f;font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;margin-bottom:6px}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 0;border-top:1px solid #2c2c2e;font-size:13.5px;line-height:1.35}
+.mrow:first-of-type{margin-top:8px}
+.mrow em{display:block;font-style:normal;color:#2997ff;font-size:11.5px;margin-top:3px}
+.mrow b{font-size:11.5px;font-weight:600;text-align:right;white-space:nowrap}
+.mrow b.fut{color:#ff9f0a}.mrow b.now{color:#30d158}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.work{display:flex;flex-direction:column;background:var(--alt);border-radius:22px;padding:28px;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.work:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.work h3{font-size:20px;line-height:1.2}
+.work p{color:var(--soft);font-size:15.5px;margin-top:10px;flex:1}
+.work .go{margin-top:18px;color:var(--blue);font-weight:500;font-size:15.5px}
+.work .go::after{content:" \203A";font-size:18px}
+@media(max-width:900px){.works{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.work{transition:none}.work:hover{transform:none}}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border-radius:22px;padding:28px}
+.card svg{width:36px;height:36px;margin-bottom:18px}
+.card p{color:var(--soft);font-size:16px;margin-top:10px}
+.privacy{margin-top:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border-radius:22px;padding:24px 28px}
+.privacy svg{width:40px;height:40px}
+.privacy p{color:var(--soft);font-size:15.5px;margin-top:4px}
+
+.skills{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.box{border:1px solid var(--line);border-radius:22px;padding:28px}
+.box p{color:var(--soft);font-size:15.5px;margin-top:20px}
+.langs{margin-top:12px}
+.lang{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) minmax(0,4rem);gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.lang:first-child{border-top:0}
+.track{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.fill{height:100%;border-radius:3px;background:var(--blue)}
+.lang em{font-style:normal;color:var(--soft);font-size:14.5px;text-align:right;white-space:nowrap}
+
+.contact{background:#000;color:#f5f5f7;text-align:center}
+.contact h2{max-width:16ch;margin:0 auto}
+.contact .lead{color:#a1a1a6;margin:20px auto 0;max-width:46ch}
+.contact .btn.solid{background:#2997ff}
+.contact .btn.ghost{color:#2997ff;box-shadow:inset 0 0 0 1px #2997ff}
+.meta{display:flex;justify-content:center;gap:12px 28px;flex-wrap:wrap;margin-top:28px;font-size:15px;color:#a1a1a6}
+footer{background:#000;color:#86868b;font-size:13px;padding:20px max(5vw,16px);border-top:1px solid #1c1c1e}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.toast{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:24px;z-index:30;width:min(380px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:18px 18px 18px 20px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 20px 50px rgba(0,0,0,.18);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:start;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1)}
+.toast.show{opacity:1;transform:none;pointer-events:auto}
+.toast img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.toast b{display:block;font-size:15.5px;line-height:1.3}
+.toast p{font-size:14.5px;color:var(--soft);margin-top:4px;line-height:1.45}
+.toast a{display:inline-block;margin-top:10px;font-size:14.5px;font-weight:600}
+.toast .x{width:32px;height:32px;margin:-6px -6px 0 0;border:0;border-radius:50%;background:var(--alt);color:var(--soft);font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.toast .x:hover{color:var(--ink)}
+@media(max-width:600px){.toast{left:16px;right:16px;bottom:16px;width:auto}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mark{animation:none;background-size:100% 100%}.sw,.sw::after{transition:none}}
+@media(max-width:1000px){.links{gap:4px}.links a{padding:6px 10px;font-size:13px}}
+@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.feature{grid-template-columns:minmax(0,1fr)}.cover{padding:28px 28px 0;order:-1}.cover svg{width:180px}}
+@media(max-width:780px){html{scroll-padding-top:104px}nav{height:auto;padding-top:10px;padding-bottom:10px}nav .wrap{flex-direction:column;gap:10px;align-items:stretch}.brand{text-align:center}.links{overflow-x:auto;scrollbar-width:none;padding:2px;margin:0 -16px;padding-inline:16px;scroll-snap-type:x proximity}.links::-webkit-scrollbar{display:none}.links a{scroll-snap-align:start;flex:none}}
+@media(max-width:720px){.split{grid-template-columns:minmax(0,1fr)}.photo{max-width:320px}.cards,.skills{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(max-width:600px){.hero .eyebrow i,.hero .eyebrow span{display:none}.brand{margin:0 auto}.stage{border-radius:22px;padding:14px}.doc{padding:20px}.card,.box{padding:22px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navegação principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio">João Lucas Rodrigues</a>
+    <div class="links" id="links">
+      <a href="#perfil">Perfil</a>
+      <a href="#percurso">Percurso</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#areas">Áreas</a>
+      <a href="#competencias">Competências</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="eyebrow"><img src="img/face.jpg" alt="" width="34" height="34">Olá, sou o João Lucas</div>
+    <h1>Rigor jurídico. <em>Fluência digital.</em></h1>
+    <p class="lead">Jurista luso-brasileiro, estudei Direito no Brasil e em Portugal, onde me licenciei pela NOVA School of Law. Junto o rigor de quem conhece a lei à fluência de quem trabalha com tecnologia, em proteção de dados, compliance e inteligência artificial.</p>
+    <div class="ctas">
+      <a class="btn solid" href="#contacto">Entrar em contacto</a>
+      <a class="btn ghost" href="#percurso">Ver percurso</a>
+    </div>
+
+    <div class="stage">
+      <article class="doc" aria-label="Diploma legal ilustrativo sobre o meu perfil">
+        <div class="head"><span>Diário de um jurista</span><span>Lisboa, 2026</span></div>
+        <h3>Do perfil profissional</h3>
+        <div class="art">Artigo 1.º<span>Objeto</span></div>
+        <p>1. O presente perfil tem por objeto <span class="mark">traduzir requisitos legais em soluções que funcionam</span>.</p>
+        <p>2. Aplica-se à proteção de dados, ao compliance e à inteligência artificial, em Portugal e no Brasil.</p>
+        <div class="art">Artigo 2.º<span>Princípios</span></div>
+        <p>A privacidade é garantida desde a conceção e por defeito.</p>
+      </article>
+      <div class="side">
+        <aside class="note">
+          <small>Nota à margem</small>
+          <p>O artigo 2.º segue o art. 25.º do RGPD: proteção de dados desde a conceção e por defeito.</p>
+        </aside>
+        <div class="panel">
+          <h3>Preferências de privacidade</h3>
+          <div class="row"><div>Essenciais<em>Necessárias para o site funcionar</em></div><button class="sw" type="button" role="switch" aria-checked="true" aria-label="Essenciais, sempre ativas" disabled></button></div>
+          <div class="row"><div>Métricas<em>Desligadas por defeito</em></div><button class="sw" type="button" role="switch" aria-checked="false" aria-label="Métricas" id="metrics"></button></div>
+          <p class="status" id="status" aria-live="polite">Experimente o interruptor. É uma demonstração: este site não recolhe nenhum dado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" aria-label="Em números">
+  <div class="wrap stats">
+    <div class="stat"><b>2</b><span>sistemas jurídicos, português e brasileiro</span></div>
+    <div class="stat"><b>4</b><span>línguas de trabalho</span></div>
+    <div class="stat"><b>2 anos</b><span>de estágio em contencioso cível</span></div>
+    <div class="stat"><b>5</b><span>cursos de formação complementar</span></div>
+  </div>
+</section>
+
+<section class="band" id="perfil">
+  <div class="wrap split">
+    <div class="sidecol">
+      <div class="photo"><img src="img/face.jpg" alt="Fotografia de João Lucas de Almeida Rodrigues" width="400" height="400"></div>
+      <ol class="route" aria-label="Percurso em três cidades">
+        <li><span class="yr">2020</span><b>Rio de Janeiro</b><span>Início de Direito na PUC-Rio</span></li>
+        <li><span class="yr">2021</span><b>São Paulo</b><span>Mackenzie e estágio em contencioso cível no MEAZ</span></li>
+        <li><span class="yr">2024</span><b>Lisboa</b><span>Licenciatura na NOVA School of Law, concluída em 2026</span></li>
+      </ol>
+    </div>
+    <div>
+      <div class="label">Perfil</div>
+      <h2>Formação jurídica, pensamento de produto</h2>
+      <div class="story">
+        <p class="intro">Sou o João Lucas, jurista luso-brasileiro. O meu percurso começou no Rio de Janeiro, passou por São Paulo e terminou em Lisboa, e cada mudança obrigou-me a olhar para o Direito a partir de um novo sistema.</p>
+        <p>Em São Paulo, enquanto estudava, comecei a trabalhar num escritório de contencioso cível. Foi aí que conheci o lado prático da profissão: escrever para um tribunal, cumprir prazos e explicar um processo a quem não é jurista.</p>
+        <p>Quando cheguei a Lisboa, já me interessava o que acontece quando a lei encontra a tecnologia. Na NOVA juntei ao direito brasileiro o português e o europeu, e hoje dedico-me sobretudo à proteção de dados e à regulação da inteligência artificial, áreas onde uma boa leitura da lei tem de se traduzir em algo que funcione na prática.</p>
+        <p>Procuro agora uma equipa onde possa pôr este percurso ao serviço de projetos de compliance, privacidade ou legal tech.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="percurso">
+  <div class="wrap">
+    <div class="sechead"><div class="label">Percurso</div><h2>Formação e experiência</h2></div>
+    <div class="groups">
+      <div class="group">
+        <h3>Formação académica</h3>
+        <ul class="tl">
+          <li><div class="when">2024 – 2026</div><div><b>Licenciatura em Direito</b><div class="where">NOVA School of Law, Universidade NOVA de Lisboa</div><p>Concluída em setembro de 2026, com classificação final de 14 valores.</p></div></li>
+          <li><div class="when">2021 – 2024</div><div><b>Bacharelado em Direito</b><div class="where">Universidade Presbiteriana Mackenzie, São Paulo</div><p>Média final de 8,8 em 10. Transferência para a NOVA School of Law.</p></div></li>
+          <li><div class="when">2020 – 2021</div><div><b>Bacharelado em Direito</b><div class="where">PUC-Rio, Rio de Janeiro</div><p>Transferência para a Universidade Presbiteriana Mackenzie.</p></div></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Experiência</h3>
+        <ul class="tl">
+          <li><div class="when">2023 – 2025</div><div><b>Estagiário jurídico, MEAZ Advogados</b><div class="where">Direito civil, Niterói, em regime híbrido entre São Paulo e Rio de Janeiro</div><p>Redação de petições iniciais e procurações em ações de consumo, como atrasos de voos. Pesquisa de jurisprudência e acompanhamento de processos nos tribunais.</p></div></li>
+          <li><div class="when">Ago. – set. 2026</div><div><b>Anfitrião de restaurante, Ukino</b><div class="where">Palmeiras Village, Porches, Algarve</div><p>Receção de clientes, gestão de reservas e preparação do serviço, com atendimento em inglês, francês e espanhol.</p></div></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Formação complementar e atividades</h3>
+        <ul class="tl" id="courses"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="trabalhos">
+  <div class="wrap">
+    <div class="sechead"><div class="label">Trabalhos</div><h2>Direito que se pode usar</h2></div>
+    <div class="feature">
+      <div class="txt">
+        <div class="label">Ferramenta interativa</div>
+        <h3>Classificador do Regulamento da IA</h3>
+        <p>Cinco perguntas sobre um sistema de IA e a resposta: a categoria de risco, os deveres de quem o fornece ou usa, o artigo de cada conclusão e a data a partir da qual se aplica. Já reflete as alterações do Regulamento (UE) 2026/1744.</p>
+        <div class="chips"><span>AI Act</span><span>Omnibus Digital 2026</span><span>Classificação de risco</span></div>
+        <a class="btn ghost" href="trabalhos/classificador-ia.html">Experimentar o classificador</a>
+      </div>
+      <div class="cover" aria-hidden="true">
+        <div class="mock">
+          <div class="mprog"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <span class="mcat">Sistema de risco elevado</span>
+          <div class="mrow"><span>Emprego: filtragem de candidaturas<em>art. 6.º, n.º 2, anexo III</em></span><b class="fut">A partir de<br>2 dez. 2027</b></div>
+          <div class="mrow"><span>Informar que é uma IA<em>art. 50.º, n.º 1</em></span><b class="now">Em vigor<br>2 ago. 2026</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="works">
+      <a class="work" href="trabalhos/nota-omnibus-ia.html">
+        <div class="label">Nota jurídica</div>
+        <h3>O Regulamento da IA depois do Omnibus de 2026</h3>
+        <p>O que já se aplica, o que foi adiado e as duas novas proibições, com um caso prático sobre filtros de currículos.</p>
+        <span class="go">Ler a nota</span>
+      </a>
+      <a class="work" href="trabalhos/guia-rgpd.html">
+        <div class="label">Guia interativo</div>
+        <h3>Guia prático de RGPD para pequenas empresas</h3>
+        <p>Quinze pontos de verificação, com o artigo de cada um e as regras portuguesas, e uma barra de progresso.</p>
+        <span class="go">Abrir o guia</span>
+      </a>
+      <a class="work" href="trabalhos/estudo-clausula-antiabuso.html">
+        <div class="label">Estudo</div>
+        <h3>A cláusula geral antiabuso após a Diretiva ATAD</h3>
+        <p>O art. 38.º, n.º 2, da LGT depois da Lei n.º 32/2019, à luz da jurisprudência do TJUE e do ónus da prova.</p>
+        <span class="go">Ler o estudo</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="areas">
+  <div class="wrap">
+    <div class="sechead"><div class="label">Áreas de interesse</div><h2>Onde quero trabalhar</h2></div>
+    <div class="cards" id="areaCards"></div>
+    <div class="privacy">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="var(--tint)"/><path d="M20 9l9 3.6v6.6c0 6-3.8 10.2-9 12.3-5.2-2.1-9-6.3-9-12.3v-6.6z" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round"/><path d="M15.8 20.2l3 3 5.6-6" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>Este site pratica o que defende</h3><p>Não usa cookies, métricas nem rastreadores, não recolhe dados de quem o visita e não faz pedidos a servidores de terceiros: até as fontes tipográficas estão alojadas no próprio site.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="competencias">
+  <div class="wrap">
+    <div class="sechead"><div class="label">Competências</div><h2>Competências e línguas</h2></div>
+    <div class="skills">
+      <div class="box">
+        <h3>Competências</h3>
+        <div class="chips"><span>RGPD</span><span>Investigação jurídica</span><span>Redação jurídica</span><span>Fundamentos de compliance</span><span>Excel avançado</span><span>Microsoft Office</span><span>IA generativa (Claude)</span></div>
+        <p>Responsabilidade, espírito de equipa, resiliência, curiosidade, adaptabilidade e atenção ao detalhe.</p>
+      </div>
+      <div class="box">
+        <h3>Línguas</h3>
+        <div class="langs" id="langs"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <h2>Vamos falar sobre a sua equipa</h2>
+    <p class="lead">Disponível para funções em compliance, proteção de dados e legal tech, e para o estágio da Ordem dos Advogados.</p>
+    <div class="ctas">
+      <button class="btn solid" type="button" id="copy">Copiar email</button>
+      <a class="btn ghost" href="https://www.linkedin.com/in/joaolucas7">LinkedIn</a>
+    </div>
+    <div class="meta"><span id="mail" data-u="j.lucasalmei7" data-d="gmail.com">j.lucasalmei7 [arroba] gmail.com</span><span>linkedin.com/in/joaolucas7</span><span>Lisboa, Portugal</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© 2026 João Lucas de Almeida Rodrigues</span><span>Sem cookies. Sem rastreadores.</span></div>
+</footer>
+
+<aside class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+  <img src="img/face.jpg" alt="" width="40" height="40">
+  <div>
+    <b>Olá! Criei este site como o meu portfólio.</b>
+    <p>Além do currículo, mostra o que defendo na prática: sem cookies, sem rastreadores e com trabalhos que pode experimentar.</p>
+    <a href="#trabalhos" id="toastGo">Ver os trabalhos</a>
+  </div>
+  <button class="x" type="button" id="toastX" aria-label="Fechar mensagem">×</button>
+</aside>
+
+<script>
+{
+  const courses=[
+    ["2026","Direito Desportivo no Futebol Profissional","Liga Portuguesa Business School, em curso"],
+    ["2026","AI, Justice and the Rule of Law","UNESCO e Universidade de Oxford"],
+    ["2026","AI Literacy","IBM SkillsBuild"],
+    ["2024","Direito Digital e Proteção de Dados","PUC-SP"],
+    ["2023","ESG e Impacto Social das Práticas Empresariais","PUC-SP"],
+    ["2024 – 2026","Equipa de futsal da NOVA School of Law","Membro da equipa"],
+    ["Atual","NOVA Financial Literacy Club","Membro do núcleo de literacia financeira da NOVA School of Law"]
+  ];
+  const areas=[
+    {t:"Proteção de dados",d:"RGPD e ePrivacy, gestão de consentimento, bases de licitude, avaliações de impacto e acordos de tratamento de dados.",i:'<rect x="9" y="16" width="18" height="14" rx="3"/><path d="M13 16v-4a5 5 0 0 1 10 0v4"/>'},
+    {t:"Compliance e KYC",d:"Prevenção do branqueamento de capitais, due diligence de clientes e programas de cumprimento normativo, num contexto luso-brasileiro.",i:'<circle cx="16" cy="16" r="7"/><path d="M21 21l7 7"/>'},
+    {t:"Inteligência artificial",d:"O Regulamento da IA e as obrigações de quem desenvolve e utiliza sistemas de IA. Fluxos jurídicos assistidos por IA.",i:'<rect x="10" y="10" width="16" height="16" rx="4"/><path d="M14 5v5M22 5v5M14 26v5M22 26v5M5 14h5M5 22h5M26 14h5M26 22h5"/>'},
+    {t:"Direito fiscal e da UE",d:"Planeamento fiscal, normas antiabuso e a influência do direito da União e do TJUE nos ordenamentos nacionais.",i:'<path d="M18 5v26M10 31h16M9 10h18M9 10l-4 9h8zM27 10l-4 9h8z"/>'}
+  ];
+  const langs=[["Português",100,"Nativo"],["Inglês",83,"C1"],["Espanhol",67,"B2"],["Francês",50,"B1"]];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  document.getElementById('courses').innerHTML=courses.map(([w,t,p])=>`<li><div class="when">${esc(w)}</div><div><b>${esc(t)}</b><div class="where">${esc(p)}</div></div></li>`).join('');
+  document.getElementById('areaCards').innerHTML=areas.map(a=>`<div class="card"><svg viewBox="0 0 36 36" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${a.i}</svg><h3>${esc(a.t)}</h3><p>${esc(a.d)}</p></div>`).join('');
+  document.getElementById('langs').innerHTML=langs.map(([n,v,l])=>`<div class="lang"><span>${esc(n)}</span><div class="track"><div class="fill" style="width:${v}%"></div></div><em>${esc(l)}</em></div>`).join('');
+
+  const sw=document.getElementById('metrics'), st=document.getElementById('status');
+  sw.addEventListener('click',()=>{
+    const on=sw.getAttribute('aria-checked')!=='true';
+    sw.setAttribute('aria-checked',String(on));
+    st.textContent=on?'Consentimento dado. Num site real, as métricas seriam ativadas agora. Aqui continua tudo desligado.':'Consentimento retirado, tão facilmente como foi dado, como exige o art. 7.º, n.º 3, do RGPD.';
+  });
+
+  const navLinks=[...document.querySelectorAll('#links a')];
+  const spy=new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on&&a.parentElement.scrollWidth>a.parentElement.clientWidth)a.parentElement.scrollTo({left:a.offsetLeft-16,behavior:'smooth'})}) } });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  navLinks.forEach(a=>{const sec=document.querySelector(a.getAttribute('href'));if(sec)spy.observe(sec)});
+
+  const mailEl=document.getElementById('mail'); mailEl.textContent=mailEl.dataset.u+String.fromCharCode(64)+mailEl.dataset.d;
+
+  const toast=document.getElementById('toast');
+  const hideToast=()=>{toast.classList.remove('show');toast.setAttribute('aria-hidden','true')};
+  setTimeout(()=>{toast.classList.add('show');toast.setAttribute('aria-hidden','false')},5000);
+  document.getElementById('toastX').addEventListener('click',hideToast);
+  document.getElementById('toastGo').addEventListener('click',hideToast);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')hideToast()});
+  const copy=document.getElementById('copy');
+  copy.addEventListener('click',async()=>{
+    const t=document.getElementById('mail').textContent;
+    try{await navigator.clipboard.writeText(t);copy.textContent='Email copiado'}catch(e){copy.textContent='Copie o email abaixo'}
+    setTimeout(()=>{copy.textContent='Copiar email'},2200);
+  });
+}
+</script>
+</body>
+</html>

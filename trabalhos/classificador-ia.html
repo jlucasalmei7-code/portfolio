@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classificador do Regulamento da IA</title>
+<meta name="description" content="Descubra em que categoria do Regulamento (UE) 2024/1689 o seu sistema de IA se enquadra, com o artigo de cada conclusão e as datas da alteração de 2026.">
+<meta name="author" content="João Lucas de Almeida Rodrigues">
+<link rel="canonical" href="https://jlucasalmei7-code.github.io/portfolio/trabalhos/classificador-ia.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Classificador do Regulamento da IA">
+<meta property="og:description" content="Descubra em que categoria do Regulamento (UE) 2024/1689 o seu sistema de IA se enquadra, com o artigo de cada conclusão e as datas da alteração de 2026.">
+<meta property="og:url" content="https://jlucasalmei7-code.github.io/portfolio/trabalhos/classificador-ia.html">
+<meta property="og:image" content="https://jlucasalmei7-code.github.io/portfolio/img/face.jpg">
+<meta name="twitter:card" content="summary">
+<style>
+@font-face{font-family:"Inter";font-weight:300 550;font-display:swap;src:url(../fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:551 800;font-display:swap;src:url(../fonts/inter-700.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--alt:light-dark(#f5f5f7,#101012);--card:light-dark(#ffffff,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#e2e2e7,#2c2c2e);--blue:light-dark(#0066cc,#2997ff);--tint:light-dark(#e8f1fc,#0d2a4a);--proibido:light-dark(#c4161c,#ff6961);--alto:light-dark(#b25000,#ff9f0a);--transp:light-dark(#0066cc,#2997ff);--minimo:light-dark(#1f7a36,#30d158);--fora:light-dark(#6e6e73,#8e8e93);--warnbg:light-dark(#fff5e6,#2a1f0d);--redbg:light-dark(#fdeceb,#2a1212)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--alt);color:var(--ink);font:17px/1.6 "Inter",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:20;height:52px;padding:0 max(5vw,16px);background:rgba(8,20,40,.85);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .in{max-width:1120px;margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav .brand{font:600 16px "Inter",sans-serif;color:#fff;text-decoration:none;white-space:nowrap}
+nav .back{color:#c9d4e4;font-size:13.5px;font-weight:500;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);text-decoration:none;white-space:nowrap}
+nav .back:hover{color:#fff;background:rgba(255,255,255,.12)}
+.top{color:#fff;padding:clamp(48px,7vw,88px) max(5vw,16px) clamp(96px,10vw,128px);background:radial-gradient(60% 60% at 50% 0%,rgba(80,150,255,.26),transparent 70%),linear-gradient(180deg,#081428 0%,#0c2244 60%,#10305c 100%)}
+.top .in{max-width:860px;margin:0 auto}
+.label{font-size:15px;font-weight:600;color:#8ec5ff;margin-bottom:14px}
+h1,h2,h3{font-family:"Inter",sans-serif;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.top h1{font-size:clamp(34px,5vw,56px);line-height:1.05;font-weight:700}
+.top .lead{font-size:clamp(17px,1.6vw,20px);color:#b9c6da;margin:18px 0 0;max-width:58ch}
+.top .meta{font-size:13.5px;color:#8a9bb5;margin-top:16px}
+main{max-width:860px;margin:-72px auto 0;padding:0 max(5vw,16px) 80px;position:relative}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,36px);margin-bottom:20px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 16px 40px rgba(0,0,0,.08)}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;font-weight:600}
+.note{font-size:13.5px;color:var(--soft);margin-top:24px;padding:0 4px}
+footer{text-align:center;font-size:13px;color:var(--soft);padding:0 16px 40px}
+footer a{color:var(--blue);text-decoration:none}
+
+.prog{display:flex;gap:6px;margin-bottom:24px}.prog i{flex:1;height:4px;border-radius:4px;background:var(--line)}.prog i.on{background:var(--blue)}
+.passo-n{font-size:13.5px;font-weight:600;color:var(--blue);margin-bottom:6px}
+.ajuda{color:var(--soft);font-size:15.5px;margin:8px 0 20px}
+.op{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;margin:10px 0;cursor:pointer;background:var(--card);transition:border-color .15s,background .15s}
+.op:hover{border-color:var(--blue)}
+.op input{margin-top:4px;accent-color:var(--blue);width:18px;height:18px;flex:none}
+.op.marcada{border-color:var(--blue);background:var(--tint)}
+.op small{display:block;color:var(--soft);font-size:13.5px;margin-top:4px}
+.art{font-size:12.5px;font-weight:600;color:var(--blue)}
+details{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:var(--card)}
+summary{padding:14px 16px;cursor:pointer;font-weight:600}
+details .dentro{padding:0 16px 10px}
+.acoes{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+button{font:500 16px "Inter",sans-serif;border-radius:999px;padding:0 24px;min-height:46px;cursor:pointer;border:0}
+.prim{background:var(--blue);color:#fff}.prim:hover{background:color-mix(in srgb,var(--blue) 88%,#000)}
+.sec{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.op:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.res-cat{display:inline-block;color:#fff;font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px}
+.res-titulo{font-size:19px;line-height:1.5;margin:16px 0 8px}
+.dever{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:16px 0;border-top:1px solid var(--line)}
+.dever .d{font-size:13.5px;font-weight:600;text-align:right;white-space:nowrap}
+.dever .d.vigor{color:var(--minimo)}.dever .d.futuro{color:var(--alto)}
+.dever .quem{font-size:12.5px;font-weight:600;color:var(--soft)}
+.aviso{background:var(--warnbg);border-left:3px solid var(--alto);padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px}
+.coima{background:var(--redbg);border-left:3px solid var(--proibido);padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px}
+.linha{position:relative;margin:24px 0 4px 8px;padding-left:26px;border-left:2px solid var(--line)}
+.marco{position:relative;margin:0 0 20px}
+.marco:before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--blue)}
+.marco.passou:before{background:var(--blue)}
+.marco b{font-size:15.5px;font-weight:600}
+.marco span{display:block;color:var(--soft);font-size:15px}
+.marco span.art{color:var(--blue);font-size:12.5px}
+@media(max-width:560px){.dever{grid-template-columns:minmax(0,1fr)}.dever .d{text-align:left}}
+
+</style>
+</head>
+<body>
+<nav><div class="in"><a class="brand" href="../index.html">João Lucas Rodrigues</a><a class="back" href="../index.html#trabalhos">Voltar ao portfólio</a></div></nav>
+<header class="top"><div class="in">
+  <div class="label">Ferramenta · Regulamento (UE) 2024/1689</div>
+  <h1>Em que categoria do Regulamento da IA está o seu sistema?</h1>
+  <p class="lead">Responda a cinco perguntas e veja a classificação, os deveres que se aplicam, o artigo de cada conclusão e a data a partir da qual vale, já com as alterações de 2026.</p>
+  <p class="meta" id="versao"></p>
+</div></header>
+<main>
+  <div class="card" id="app" aria-live="polite"></div>
+  <section class="card">
+    <h2>Calendário de aplicação</h2>
+    <p class="ajuda">Após o Regulamento (UE) 2026/1744 (Omnibus Digital em matéria de IA), publicado no Jornal Oficial em 24 de julho de 2026.</p>
+    <div class="linha" id="linha"></div>
+  </section>
+  <p class="note">Ferramenta informativa, feita a partir dos textos oficiais em português publicados no Jornal Oficial da UE. Não é aconselhamento jurídico: a classificação depende dos factos concretos e das orientações da Comissão.</p>
+</main>
+<footer><a href="../index.html#trabalhos">Ver outros trabalhos</a></footer>
+<script type="module">
+// Classificador do Regulamento (UE) 2024/1689 (Regulamento da Inteligência Artificial), na redação dada pelo
+// Regulamento (UE) 2026/1744 (Omnibus Digital em matéria de IA, JO de 24.7.2026).
+// Cada regra cita o artigo de onde vem. Função pura: classificar(respostas) -> resultado. Não é aconselhamento jurídico.
+
+const VERSAO = 'Regulamento (UE) 2024/1689, com as alterações do Regulamento (UE) 2026/1744 · textos do JO conferidos em 30.11.2026';
+
+// ---------------------------------------------------------------- datas de aplicação (art. 113.º, na redação de 2026)
+const DATAS = {
+  proibicoes: { data: '2025-02-02', base: 'art. 113.º, 3.º parágrafo, al. a)' },
+  proibicoesNovas: { data: '2026-12-02', base: 'art. 113.º, 3.º parágrafo, al. a), na redação do Reg. 2026/1744' },
+  transparencia: { data: '2026-08-02', base: 'art. 113.º, 2.º parágrafo (aplicação geral)' },
+  marcacaoLegado: { data: '2026-12-02', base: 'art. 111.º, n.º 4, aditado pelo Reg. 2026/1744 (sistemas no mercado antes de 2.8.2026)' },
+  altoRiscoAnexoIII: { data: '2027-12-02', base: 'art. 113.º, 3.º parágrafo, al. c), subal. i), na redação do Reg. 2026/1744' },
+  altoRiscoAnexoI: { data: '2028-08-02', base: 'art. 113.º, 3.º parágrafo, al. c), subal. ii), na redação do Reg. 2026/1744' },
+  autoridadesPublicas: { data: '2030-08-02', base: 'art. 111.º, n.º 2, na redação do Reg. 2026/1744 (sistemas de risco elevado de autoridades públicas já no mercado)' },
+};
+
+// ---------------------------------------------------------------- práticas proibidas (art. 5.º, n.º 1)
+const PROIBICOES = [
+  { id: 'a', texto: 'Técnicas subliminares, manipuladoras ou enganadoras que distorcem substancialmente o comportamento e causam (ou podem causar) danos significativos', art: 'art. 5.º, n.º 1, al. a)' },
+  { id: 'b', texto: 'Exploração de vulnerabilidades devidas à idade, incapacidade ou situação socioeconómica, com distorção do comportamento e danos significativos', art: 'art. 5.º, n.º 1, al. b)' },
+  { id: 'bA', texto: 'Gerar ou manipular imagens, vídeos ou áudios realistas das partes íntimas de uma pessoa identificável, ou dela em comportamento sexualmente explícito, sem o seu consentimento explícito', art: 'art. 5.º, n.º 1, al. b-A) e n.os 1-A e 1-B (Reg. 2026/1744)', nova: true },
+  { id: 'bB', texto: 'Gerar, manipular ou reproduzir material de abuso sexual de crianças (art. 2.º, al. c) e e), da Diretiva 2011/93/UE)', art: 'art. 5.º, n.º 1, al. b-B) e n.º 1-A (Reg. 2026/1744)', nova: true },
+  { id: 'c', texto: 'Classificação social: pontuar pessoas pelo comportamento social ou características pessoais, com tratamento prejudicial em contextos não relacionados ou desproporcionado', art: 'art. 5.º, n.º 1, al. c)' },
+  { id: 'd', texto: 'Prever o risco de uma pessoa cometer um crime com base exclusivamente na definição de perfis ou em traços de personalidade', art: 'art. 5.º, n.º 1, al. d)', excecao: 'Não abrange sistemas que apoiam a avaliação humana já baseada em factos objetivos e verificáveis ligados a uma atividade criminosa.' },
+  { id: 'e', texto: 'Criar ou ampliar bases de dados de reconhecimento facial com recolha aleatória de imagens da Internet ou de videovigilância (TVCF)', art: 'art. 5.º, n.º 1, al. e)' },
+  { id: 'f', texto: 'Inferir emoções de pessoas no local de trabalho ou em instituições de ensino', art: 'art. 5.º, n.º 1, al. f)', excecao: 'Exceto quando o sistema se destina a razões médicas ou de segurança.' },
+  { id: 'g', texto: 'Categorização biométrica individual para deduzir raça, opiniões políticas, filiação sindical, convicções religiosas ou filosóficas, vida ou orientação sexual', art: 'art. 5.º, n.º 1, al. g)', excecao: 'Não abrange rotulagem ou filtragem de conjuntos de dados biométricos legalmente adquiridos no domínio da aplicação da lei.' },
+  { id: 'h', texto: 'Identificação biométrica à distância em tempo real em espaços públicos, para efeitos de aplicação da lei', art: 'art. 5.º, n.º 1, al. h), e n.os 2 a 7', excecao: 'Admitida só quando estritamente necessária para: busca de vítimas de rapto, tráfico ou exploração sexual e de pessoas desaparecidas; prevenção de ameaça iminente à vida ou de ataque terrorista; localização de suspeitos de crimes do anexo II puníveis com pena máxima de pelo menos 4 anos; com avaliação de impacto, registo e as garantias do direito nacional.' },
+];
+
+// ---------------------------------------------------------------- anexo III (sistemas de risco elevado do art. 6.º, n.º 2)
+const ANEXO_III = [
+  { n: 1, area: 'Dados biométricos', itens: [['a', 'Identificação biométrica à distância (não inclui a mera verificação de que a pessoa é quem diz ser)'], ['b', 'Categorização biométrica por atributos sensíveis ou protegidos'], ['c', 'Reconhecimento de emoções']] },
+  { n: 2, area: 'Infraestruturas críticas', itens: [['', 'Componente de segurança na gestão de infraestruturas digitais críticas, trânsito rodoviário, água, gás, aquecimento ou eletricidade']] },
+  { n: 3, area: 'Educação e formação profissional', itens: [['a', 'Acesso, admissão ou afetação a instituições de ensino'], ['b', 'Avaliação dos resultados da aprendizagem'], ['c', 'Avaliação do nível de educação a que a pessoa terá acesso'], ['d', 'Deteção de práticas proibidas (fraude) em testes']] },
+  { n: 4, area: 'Emprego e gestão de trabalhadores', itens: [['a', 'Recrutamento e seleção: anúncios direcionados, filtragem de candidaturas, avaliação de candidatos'], ['b', 'Decisões sobre condições de trabalho, promoção, despedimento, atribuição de tarefas ou avaliação do desempenho']] },
+  { n: 5, area: 'Serviços essenciais públicos e privados', itens: [['a', 'Elegibilidade para prestações e serviços públicos essenciais, incluindo cuidados de saúde'], ['b', 'Solvabilidade ou classificação de crédito (exceto deteção de fraude financeira)'], ['c', 'Avaliação de risco e preço em seguros de vida e de saúde'], ['d', 'Triagem de chamadas de emergência e de doentes em urgência']] },
+  { n: 6, area: 'Aplicação da lei', itens: [['a', 'Risco de uma pessoa vir a ser vítima de crime'], ['b', 'Polígrafos e instrumentos semelhantes'], ['c', 'Fiabilidade de provas numa investigação'], ['d', 'Risco de cometer crime ou reincidir (não exclusivamente por perfis)'], ['e', 'Definição de perfis na deteção ou investigação de crimes']] },
+  { n: 7, area: 'Migração, asilo e fronteiras', itens: [['a', 'Polígrafos e instrumentos semelhantes'], ['b', 'Avaliação de riscos de quem pretende entrar no território'], ['c', 'Apoio à análise de pedidos de asilo, visto e autorização de residência'], ['d', 'Deteção, reconhecimento ou identificação de pessoas (exceto verificação de documentos de viagem)']] },
+  { n: 8, area: 'Justiça e processos democráticos', itens: [['a', 'Apoio a uma autoridade judiciária na interpretação de factos e do direito, ou na resolução alternativa de litígios'], ['b', 'Influenciar o resultado de eleições ou referendos ou o comportamento de voto (exceto ferramentas logísticas de campanha)']] },
+];
+
+// condições da derrogação do art. 6.º, n.º 3
+const DERROGACOES = [
+  { id: 'a', texto: 'Executa uma tarefa processual restrita' },
+  { id: 'b', texto: 'Melhora o resultado de uma atividade humana já concluída' },
+  { id: 'c', texto: 'Deteta padrões ou desvios de decisões anteriores, sem substituir nem influenciar a avaliação humana sem verificação humana adequada' },
+  { id: 'd', texto: 'Executa uma tarefa preparatória de uma avaliação relevante para os casos do anexo III' },
+];
+
+// obrigações de transparência (art. 50.º)
+const TRANSPARENCIA = [
+  { id: 'interage', quem: 'prestador', texto: 'Interage diretamente com pessoas (ex.: assistente de conversa)', dever: 'Informar as pessoas de que estão a interagir com um sistema de IA, salvo se for óbvio', art: 'art. 50.º, n.º 1' },
+  { id: 'sintetico', quem: 'prestador', texto: 'Gera conteúdo sintético de áudio, imagem, vídeo ou texto', dever: 'Marcar os resultados num formato legível por máquina e detetável como artificialmente gerado ou manipulado (não se aplica a mera edição de apoio)', art: 'art. 50.º, n.º 2' },
+  { id: 'emocoes', quem: 'implantação', texto: 'Usa reconhecimento de emoções ou categorização biométrica', dever: 'Informar as pessoas expostas do funcionamento do sistema e tratar os dados conforme o RGPD', art: 'art. 50.º, n.º 3' },
+  { id: 'deepfake', quem: 'implantação', texto: 'Gera ou manipula imagem, áudio ou vídeo que constitui uma falsificação profunda (deepfake)', dever: 'Revelar que o conteúdo foi artificialmente gerado ou manipulado (em obras artísticas, satíricas ou ficcionais, basta divulgar de forma que não prejudique a obra)', art: 'art. 50.º, n.º 4, 1.º parágrafo' },
+  { id: 'textoPublico', quem: 'implantação', texto: 'Gera ou manipula texto publicado para informar o público sobre questões de interesse público', dever: 'Revelar que o texto foi gerado ou manipulado por IA, salvo revisão humana com responsável editorial', art: 'art. 50.º, n.º 4, 2.º parágrafo' },
+];
+
+const COIMAS = {
+  proibicao: { valor: 'até 35 000 000 € ou 7 % do volume de negócios anual mundial, o que for mais elevado', art: 'art. 99.º, n.º 3' },
+  obrigacoes: { valor: 'até 15 000 000 € ou 3 % do volume de negócios anual mundial, o que for mais elevado', art: 'art. 99.º, n.º 4 (inclui as obrigações de transparência do art. 50.º)' },
+  pme: 'Para PME, empresas em fase de arranque e pequenas empresas de média capitalização, aplica-se o montante ou a percentagem que for mais baixo (art. 99.º, n.os 6 e 6-A).',
+};
+
+const fmt = (iso) => { const [a, m, d] = iso.split('-'); const mes = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][+m - 1]; return `${+d} de ${mes} de ${a}`; };
+const dataPorExtenso = fmt;
+
+// ---------------------------------------------------------------- a classificação
+// respostas = { ehIA, militar, investigacao, papel: 'prestador'|'implantacao'|'pessoal', proibicoes: [ids], excecoes: [ids],
+//   anexoI: bool, anexoIII: ['4a', ...], perfis: bool, derrogacoes: [ids], autoridadePublica: bool, transparencia: [ids] }
+function classificar(r, hoje = new Date().toISOString().slice(0, 10)) {
+  const res = { categoria: null, titulo: '', resumo: '', deveres: [], artigos: [], datas: [], coima: null, avisos: [] };
+  const em = (d) => ({ ...d, vigor: hoje >= d.data, extenso: fmt(d.data) });
+  if (r.ehIA === false) return { ...res, categoria: 'fora', titulo: 'Fora do âmbito', resumo: 'Pela descrição, não é um «sistema de IA» na aceção do art. 3.º, ponto 1: um sistema baseado em máquinas que, a partir dos dados que recebe, infere como gerar resultados (previsões, conteúdos, recomendações ou decisões).', artigos: ['art. 3.º, ponto 1'] };
+  if (r.militar) return { ...res, categoria: 'fora', titulo: 'Fora do âmbito', resumo: 'Sistemas usados exclusivamente para fins militares, de defesa ou de segurança nacional estão excluídos.', artigos: ['art. 2.º, n.º 3'] };
+  if (r.investigacao) return { ...res, categoria: 'fora', titulo: 'Fora do âmbito (por agora)', resumo: 'Sistemas desenvolvidos e colocados em serviço exclusivamente para investigação científica estão excluídos, tal como a investigação e o desenvolvimento antes da colocação no mercado. Os testes em condições reais não beneficiam desta exclusão.', artigos: ['art. 2.º, n.º 6', 'art. 2.º, n.º 8'] };
+  if (r.papel === 'pessoal') res.avisos.push('Uso puramente pessoal e não profissional: as obrigações de quem implanta o sistema não se aplicam a si (art. 2.º, n.º 10). As regras para quem fornece o sistema continuam a valer.');
+
+  // 1) proibições: a categoria mais grave
+  const pro = PROIBICOES.filter((p) => (r.proibicoes || []).includes(p.id) && !(r.excecoes || []).includes(p.id));
+  if (pro.length) {
+    res.categoria = 'proibido'; res.titulo = 'Prática proibida';
+    res.resumo = 'O sistema enquadra-se numa prática de IA proibida: não pode ser colocado no mercado, colocado em serviço nem utilizado na UE.';
+    for (const p of pro) { res.deveres.push({ texto: p.texto, art: p.art, data: em(p.nova ? DATAS.proibicoesNovas : DATAS.proibicoes) }); res.artigos.push(p.art); }
+    if (pro.some((p) => p.id === 'h')) res.avisos.push(PROIBICOES.find((p) => p.id === 'h').excecao);
+    res.coima = COIMAS.proibicao;
+    res.datas = res.deveres.map((d) => d.data);
+    return res;
+  }
+  // 2) risco elevado
+  const anexoIII = (r.anexoIII || []).map((k) => { const a = ANEXO_III.find((x) => x.n === +k[0]); const it = a && a.itens.find(([l]) => l === (k.slice(1) || '')); return it ? { k, area: a.area, texto: it[1], art: `anexo III, ponto ${a.n}${it[0] ? `, al. ${it[0]})` : ''}` } : null; }).filter(Boolean);
+  let alto = false;
+  if (r.anexoI) {
+    alto = true; res.deveres.push({ texto: 'Componente de segurança (ou o próprio produto) abrangido pela legislação de harmonização do anexo I e sujeito a avaliação da conformidade por terceiros', art: 'art. 6.º, n.º 1 (e n.os 1-A a 1-C, Reg. 2026/1744)', data: em(DATAS.altoRiscoAnexoI) });
+  }
+  if (anexoIII.length) {
+    const derroga = !r.perfis && (r.derrogacoes || []).length > 0;
+    if (r.perfis) res.avisos.push('Como o sistema faz definição de perfis de pessoas singulares, é sempre de risco elevado: a derrogação do art. 6.º, n.º 3 não se aplica (art. 6.º, n.º 3, último parágrafo).');
+    if (derroga) {
+      res.avisos.push(`Possível derrogação do art. 6.º, n.º 3 (condição ${r.derrogacoes.join(', ')}): o sistema pode não ser de risco elevado se não representar risco significativo nem influenciar de forma significativa as decisões. Quem fornece o sistema tem de documentar essa avaliação antes de o colocar no mercado e registá-lo (art. 6.º, n.º 4, e art. 49.º, n.º 2).`);
+      for (const a of anexoIII) res.artigos.push(a.art);
+    } else {
+      alto = true;
+      for (const a of anexoIII) res.deveres.push({ texto: `${a.area}: ${a.texto}`, art: `art. 6.º, n.º 2, ${a.art}`, data: em(DATAS.altoRiscoAnexoIII) });
+    }
+  }
+  if (alto) {
+    res.categoria = 'alto'; res.titulo = 'Sistema de risco elevado';
+    res.resumo = r.papel === 'implantacao' || r.papel === 'pessoal'
+      ? 'Sistema de risco elevado. Como responsável pela implantação, tem obrigações próprias: usar segundo as instruções, garantir supervisão humana, monitorizar o funcionamento, guardar registos e informar as pessoas afetadas.'
+      : 'Sistema de risco elevado. Antes de o colocar no mercado: gestão de riscos, qualidade dos dados, documentação técnica, registos automáticos, transparência, supervisão humana, exatidão e cibersegurança, avaliação da conformidade, marcação CE e registo na base de dados da UE.';
+    res.artigos.push(r.papel === 'implantacao' ? 'art. 26.º' : 'arts. 8.º a 17.º, 43.º, 48.º e 49.º');
+    if (r.autoridadePublica) res.avisos.push(`Sistemas de risco elevado destinados a autoridades públicas e já no mercado têm até ${fmt(DATAS.autoridadesPublicas.data)} para cumprir (${DATAS.autoridadesPublicas.base}).`);
+    res.coima = COIMAS.obrigacoes;
+  }
+  // 3) transparência (acumula com o risco elevado)
+  const tr = TRANSPARENCIA.filter((x) => (r.transparencia || []).includes(x.id));
+  for (const x of tr) {
+    res.deveres.push({ texto: x.dever, art: x.art, quem: x.quem, data: em(DATAS.transparencia) });
+    res.artigos.push(x.art);
+    if (x.id === 'sintetico') res.avisos.push(`Se o sistema já estava no mercado antes de 2 de agosto de 2026, a marcação do conteúdo sintético pode ser feita até ${fmt(DATAS.marcacaoLegado.data)} (art. 111.º, n.º 4).`);
+  }
+  if (!res.categoria && tr.length) { res.categoria = 'transparencia'; res.titulo = 'Obrigações de transparência'; res.resumo = 'Não é de risco elevado, mas tem deveres de informação para com as pessoas.'; res.coima = COIMAS.obrigacoes; }
+  if (!res.categoria) { res.categoria = 'minimo'; res.titulo = 'Risco mínimo'; res.resumo = 'Sem obrigações específicas para este sistema no Regulamento da IA, além do dever geral de promover a literacia em IA de quem o opera (art. 4.º, na redação de 2026). Códigos de conduta voluntários são incentivados (art. 95.º).'; res.artigos.push('art. 4.º', 'art. 95.º'); }
+  res.datas = res.deveres.map((d) => d.data).filter(Boolean);
+  return res;
+}
+
+const $ = (s, e = document) => e.querySelector(s);
+const el = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstElementChild; };
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+$('#versao').textContent = VERSAO;
+const R = { ehIA: null, militar: false, investigacao: false, papel: null, proibicoes: [], excecoes: [], anexoI: false, anexoIII: [], perfis: false, derrogacoes: [], autoridadePublica: false, transparencia: [] };
+let passo = 0;
+const op = (tipo, nome, valor, rotulo, extra = '', marcado = false) => `<label class="op ${marcado ? 'marcada' : ''}"><input type="${tipo}" name="${nome}" value="${valor}" ${marcado ? 'checked' : ''}><span>${rotulo}${extra ? `<small>${extra}</small>` : ''}</span></label>`;
+const PASSOS = [
+  { titulo: 'É um sistema de IA?', ajuda: '«Sistema baseado em máquinas, com algum grau de autonomia, que, a partir dos dados que recebe, infere como gerar resultados, como previsões, conteúdos, recomendações ou decisões» (art. 3.º, ponto 1).',
+    html: () => op('radio', 'ehIA', 'sim', 'Sim: aprende com dados ou infere resultados', 'Ex.: modelo de linguagem, classificador, sistema de recomendação', R.ehIA === true) + op('radio', 'ehIA', 'nao', 'Não: segue apenas regras fixas definidas por pessoas', 'Ex.: folha de cálculo com fórmulas, filtro por palavra exata', R.ehIA === false)
+      + `<details><summary>Exclusões do âmbito (art. 2.º)</summary><div class="dentro">${op('checkbox', 'militar', '1', 'Uso exclusivamente militar, de defesa ou de segurança nacional', 'art. 2.º, n.º 3', R.militar)}${op('checkbox', 'investigacao', '1', 'Apenas investigação científica, ou ainda em desenvolvimento antes de ir para o mercado', 'art. 2.º, n.os 6 e 8', R.investigacao)}</div></details>`,
+    ler: (f) => { R.ehIA = f.ehIA ? f.ehIA[0] === 'sim' : null; R.militar = !!f.militar; R.investigacao = !!f.investigacao; return R.ehIA !== null; } },
+  { titulo: 'Qual é o seu papel?', ajuda: 'As obrigações mudam conforme quem desenvolve e quem usa o sistema.',
+    html: () => op('radio', 'papel', 'prestador', 'Desenvolvo ou coloco o sistema no mercado com o meu nome', 'Prestador (art. 3.º, ponto 3)', R.papel === 'prestador') + op('radio', 'papel', 'implantacao', 'Uso o sistema na minha empresa ou atividade profissional', 'Responsável pela implantação (art. 3.º, ponto 4)', R.papel === 'implantacao') + op('radio', 'papel', 'pessoal', 'Uso apenas a título pessoal, não profissional', 'art. 2.º, n.º 10', R.papel === 'pessoal'),
+    ler: (f) => { R.papel = f.papel ? f.papel[0] : null; return !!R.papel; } },
+  { titulo: 'O sistema faz alguma destas coisas?', ajuda: 'Práticas proibidas do art. 5.º. Marque todas as que se aplicam; se nenhuma, avance.',
+    html: () => PROIBICOES.map((p) => op('checkbox', 'proibicoes', p.id, esc(p.texto), `<span class="art">${p.art}</span>${p.nova ? ' · nova em 2026' : ''}`, R.proibicoes.includes(p.id))
+      + (p.excecao ? `<div style="margin:-4px 0 10px 48px">${op('checkbox', 'excecoes', p.id, '<small style="margin:0">Aplica-se a exceção: ' + esc(p.excecao) + '</small>', '', R.excecoes.includes(p.id))}</div>` : '')).join(''),
+    ler: (f) => { R.proibicoes = f.proibicoes || []; R.excecoes = f.excecoes || []; return true; } },
+  { titulo: 'Para que é usado?', ajuda: 'Domínios de risco elevado do anexo III e produtos regulados do anexo I.',
+    html: () => op('checkbox', 'anexoI', '1', 'É um componente de segurança (ou o próprio produto) regulado pela legislação europeia de produtos e sujeito a avaliação por terceiros', 'Ex.: dispositivos médicos, máquinas, brinquedos, elevadores · art. 6.º, n.º 1, e anexo I', R.anexoI)
+      + ANEXO_III.map((a) => `<details ${a.itens.some(([l]) => R.anexoIII.includes(a.n + l)) ? 'open' : ''}><summary>${a.n}. ${a.area}</summary><div class="dentro">${a.itens.map(([l, t]) => op('checkbox', 'anexoIII', a.n + l, esc(t), `<span class="art">anexo III, ponto ${a.n}${l ? `, al. ${l})` : ''}</span>`, R.anexoIII.includes(a.n + l))).join('')}</div></details>`).join('')
+      + `<details><summary>Detalhes que mudam a classificação</summary><div class="dentro">${op('checkbox', 'perfis', '1', 'Faz definição de perfis de pessoas (avalia aspetos pessoais como desempenho, comportamento, preferências)', 'Se sim, é sempre de risco elevado · art. 6.º, n.º 3, último parágrafo', R.perfis)}${DERROGACOES.map((d) => op('checkbox', 'derrogacoes', d.id, esc(d.texto), `art. 6.º, n.º 3, al. ${d.id})`, R.derrogacoes.includes(d.id))).join('')}${op('checkbox', 'autoridadePublica', '1', 'Destina-se a autoridades públicas', 'art. 111.º, n.º 2', R.autoridadePublica)}</div></details>`,
+    ler: (f) => { R.anexoI = !!f.anexoI; R.anexoIII = f.anexoIII || []; R.perfis = !!f.perfis; R.derrogacoes = f.derrogacoes || []; R.autoridadePublica = !!f.autoridadePublica; return true; } },
+  { titulo: 'Como se relaciona com as pessoas?', ajuda: 'Obrigações de transparência do art. 50.º. Acumulam com as categorias anteriores.',
+    html: () => TRANSPARENCIA.map((x) => op('checkbox', 'transparencia', x.id, esc(x.texto), `<span class="art">${x.art}</span> · dever de quem ${x.quem === 'prestador' ? 'fornece' : 'usa'} o sistema`, R.transparencia.includes(x.id))).join(''),
+    ler: (f) => { R.transparencia = f.transparencia || []; return true; } },
+];
+const CORES = { proibido: 'var(--proibido)', alto: 'var(--alto)', transparencia: 'var(--transp)', minimo: 'var(--minimo)', fora: 'var(--fora)' };
+function lerForm() { const f = {}; for (const i of $('#app').querySelectorAll('input:checked')) (f[i.name] ||= []).push(i.value); return f; }
+function render() {
+  const app = $('#app');
+  const pularResto = passo > 0 && (R.ehIA === false || R.militar || R.investigacao);
+  if (passo >= PASSOS.length || pularResto) return resultado();
+  const P = PASSOS[passo];
+  app.innerHTML = `<div class="prog">${PASSOS.map((_, i) => `<i class="${i <= passo ? 'on' : ''}"></i>`).join('')}</div>
+    <div class="passo-n">Pergunta ${passo + 1} de ${PASSOS.length}</div><h2>${P.titulo}</h2><p class="ajuda">${P.ajuda}</p><form>${P.html()}</form>
+    <div class="acoes"><button class="sec" ${passo ? '' : 'style="visibility:hidden"'} data-voltar>Voltar</button><button class="prim" data-seguir>${passo === PASSOS.length - 1 ? 'Ver resultado' : 'Continuar'}</button></div>`;
+  app.querySelectorAll('.op input').forEach((i) => i.addEventListener('change', () => app.querySelectorAll('.op').forEach((o) => o.classList.toggle('marcada', o.querySelector('input').checked))));
+  $('[data-seguir]', app).onclick = (e) => { e.preventDefault(); if (!P.ler(lerForm())) { app.querySelector('form').insertAdjacentHTML('beforeend', '<p class="aviso">Escolha uma opção para continuar.</p>'); return; } passo++; render(); };
+  $('[data-voltar]', app).onclick = (e) => { e.preventDefault(); P.ler(lerForm()); passo = Math.max(0, passo - 1); render(); };
+}
+function resultado() {
+  const s = classificar(R);
+  $('#app').innerHTML = `<span class="res-cat" style="background:${CORES[s.categoria]}">${s.titulo}</span>
+    <div class="res-titulo">${esc(s.resumo)}</div>
+    ${s.deveres.length ? `<h2 style="margin-top:26px;font-size:20px">O que se aplica</h2>${s.deveres.map((d) => `<div class="dever"><div>${d.quem ? `<div class="quem">dever de quem ${d.quem === 'prestador' ? 'fornece' : 'usa'} o sistema</div>` : ''}${esc(d.texto)}<div class="art">${esc(d.art)}</div></div><div class="d ${d.data.vigor ? 'vigor' : 'futuro'}">${d.data.vigor ? 'Em vigor desde' : 'A partir de'}<br>${d.data.extenso}</div></div>`).join('')}` : ''}
+    ${s.avisos.map((a) => `<div class="aviso">${esc(a)}</div>`).join('')}
+    ${s.coima ? `<div class="coima"><b>Coima máxima:</b> ${esc(s.coima.valor)} (${esc(s.coima.art)}). Para PME, aplica-se o valor mais baixo.</div>` : ''}
+    <p class="ajuda" style="margin-top:18px">Base legal: ${[...new Set(s.artigos)].map(esc).join(' · ')}</p>
+    <div class="acoes"><button class="sec" data-voltar>Rever respostas</button><button class="prim" data-novo>Classificar outro sistema</button></div>`;
+  $('[data-voltar]').onclick = () => { passo = PASSOS.length - 1; render(); };
+  $('[data-novo]').onclick = () => { Object.assign(R, { ehIA: null, militar: false, investigacao: false, papel: null, proibicoes: [], excecoes: [], anexoI: false, anexoIII: [], perfis: false, derrogacoes: [], autoridadePublica: false, transparencia: [] }); passo = 0; render(); };
+  $('#app').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+const hoje = new Date().toISOString().slice(0, 10);
+const MARCOS = [['2024-08-01', 'Entrada em vigor do Regulamento da IA', 'art. 113.º, 1.º parágrafo'], [DATAS.proibicoes.data, 'Proibições do art. 5.º e literacia em IA', DATAS.proibicoes.base], ['2025-08-02', 'Modelos de IA de finalidade geral, governação e sanções', 'art. 113.º, 3.º parágrafo, al. b)'], ['2026-07-27', 'Entra em vigor o Omnibus Digital em matéria de IA', 'Reg. (UE) 2026/1744, art. 4.º'], [DATAS.transparencia.data, 'Obrigações de transparência (art. 50.º) e aplicação geral', DATAS.transparencia.base], [DATAS.proibicoesNovas.data, 'Novas proibições: imagens íntimas não consentidas e abuso sexual de crianças; prazo de marcação para sistemas já no mercado', DATAS.proibicoesNovas.base], [DATAS.altoRiscoAnexoIII.data, 'Risco elevado do anexo III (emprego, crédito, educação, biometria...)', DATAS.altoRiscoAnexoIII.base], [DATAS.altoRiscoAnexoI.data, 'Risco elevado do anexo I (produtos regulados)', DATAS.altoRiscoAnexoI.base], [DATAS.autoridadesPublicas.data, 'Prazo final para sistemas de risco elevado de autoridades públicas já no mercado', DATAS.autoridadesPublicas.base]];
+$('#linha').innerHTML = MARCOS.map(([d, t, b]) => `<div class="marco ${hoje >= d ? 'passou' : ''}"><b>${dataPorExtenso(d)}</b><span>${esc(t)}</span><span class="art">${esc(b)}</span></div>`).join('');
+render();
+</script>
+</body>
+</html>
