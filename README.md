@@ -1,6 +1,6 @@
 # João Lucas de Almeida Rodrigues · Jurista
 
-**Site:** https://jlucasalmei7-code.github.io/portfolio/
+**Site:** https://jlucasalmei7-code.github.io/portfolio/ · [English version](https://jlucasalmei7-code.github.io/portfolio/en/) · [CV (PDF)](https://jlucasalmei7-code.github.io/portfolio/cv/CV_Joao_Lucas_Rodrigues.pdf)
 
 Jurista luso-brasileiro, licenciado em Direito pela NOVA School of Law (Lisboa, 2026), com formação nos sistemas jurídicos brasileiro e português. Trabalho no cruzamento entre o Direito e a tecnologia: proteção de dados, compliance e regulação da inteligência artificial.
 

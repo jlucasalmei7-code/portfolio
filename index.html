@@ -7,6 +7,9 @@
 <meta name="description" content="João Lucas de Almeida Rodrigues, jurista luso-brasileiro licenciado pela NOVA School of Law. Proteção de dados, compliance, legal tech e inteligência artificial.">
 <meta name="author" content="João Lucas de Almeida Rodrigues">
 <link rel="canonical" href="https://jlucasalmei7-code.github.io/portfolio/">
+<link rel="alternate" hreflang="pt" href="https://jlucasalmei7-code.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://jlucasalmei7-code.github.io/portfolio/en/">
+<link rel="alternate" hreflang="x-default" href="https://jlucasalmei7-code.github.io/portfolio/">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="pt_PT">
@@ -49,6 +52,11 @@ nav{position:sticky;top:0;z-index:10;height:52px;padding:0 max(5vw,16px);backgro
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:16px}
 .brand{font:600 16px "Inter",sans-serif;color:#fff;letter-spacing:-.01em;white-space:nowrap}
 .brand:hover{text-decoration:none}
+.langsw{flex:none;font-size:13px;font-weight:600;letter-spacing:.02em;color:#0c2244;background:#fff;border-radius:999px;padding:6px 12px;line-height:1.2}
+.langsw:hover{text-decoration:none;background:#e8eef8}
+nav .wrap{gap:12px}
+@media(min-width:781px){.links{margin-left:auto}}
+@media(max-width:780px){nav .wrap{position:relative}.langsw{position:absolute;right:0;top:0}}
 .links{display:flex;gap:6px}
 .links a{color:#c9d4e4;font-size:13.5px;font-weight:500;padding:6px 14px;border-radius:999px;white-space:nowrap;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
 .links a:hover{color:#fff;text-decoration:none;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);box-shadow:0 0 0 3px rgba(80,150,255,.15)}
@@ -229,6 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a href="#competencias">Competências</a>
       <a href="#contacto">Contacto</a>
     </div>
+    <a class="langsw" href="en/" hreflang="en" lang="en" title="English version">EN</a>
   </div>
 </nav>
 
@@ -239,7 +248,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <p class="lead">Jurista luso-brasileiro, estudei Direito no Brasil e em Portugal, onde me licenciei pela NOVA School of Law. Junto o rigor de quem conhece a lei à fluência de quem trabalha com tecnologia, em proteção de dados, compliance e KYC e regulação da inteligência artificial.</p>
     <div class="ctas">
       <a class="btn solid" href="#contacto">Entrar em contacto</a>
-      <a class="btn ghost" href="#percurso">Ver percurso</a>
+      <a class="btn ghost" href="cv/CV_Joao_Lucas_Rodrigues.pdf" download>Descarregar CV</a>
     </div>
 
     <div class="stage">
@@ -403,7 +412,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <h2>Vamos falar sobre a sua equipa</h2>
     <p class="lead">Disponível para funções em proteção de dados, compliance e KYC e legal tech.</p>
     <div class="ctas">
-      <button class="btn solid" type="button" id="copy">Copiar email</button>
+      <a class="btn solid" id="mailLink" href="#contacto">Enviar email</a>
+      <button class="btn ghost" type="button" id="copy">Copiar email</button>
+      <a class="btn ghost" href="cv/CV_Joao_Lucas_Rodrigues.pdf" download>Descarregar CV</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/joaolucas7">LinkedIn</a>
     </div>
     <div class="meta"><span id="mail" data-u="j.lucasalmei7" data-d="gmail.com">j.lucasalmei7 [arroba] gmail.com</span><span>linkedin.com/in/joaolucas7</span><span>Lisboa, Portugal</span></div>
@@ -461,11 +472,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   },{rootMargin:'-45% 0px -50% 0px'});
   navLinks.forEach(a=>{const sec=document.querySelector(a.getAttribute('href'));if(sec)spy.observe(sec)});
 
-  const mailEl=document.getElementById('mail'); mailEl.textContent=mailEl.dataset.u+String.fromCharCode(64)+mailEl.dataset.d;
+  const mailEl=document.getElementById('mail'); const addr=mailEl.dataset.u+String.fromCharCode(64)+mailEl.dataset.d; mailEl.textContent=addr;
+  document.getElementById('mailLink').href='mai'+'lto:'+addr;
 
   const toast=document.getElementById('toast');
-  const hideToast=()=>{toast.classList.remove('show');toast.setAttribute('aria-hidden','true')};
-  setTimeout(()=>{toast.classList.add('show');toast.setAttribute('aria-hidden','false')},5000);
+  const SEEN='jl-boas-vindas';
+  let seen=false; try{seen=localStorage.getItem(SEEN)==='1'}catch(e){}
+  const hideToast=()=>{toast.classList.remove('show');toast.setAttribute('aria-hidden','true');try{localStorage.setItem(SEEN,'1')}catch(e){}};
+  if(!seen) setTimeout(()=>{toast.classList.add('show');toast.setAttribute('aria-hidden','false');try{localStorage.setItem(SEEN,'1')}catch(e){}},5000);
   document.getElementById('toastX').addEventListener('click',hideToast);
   document.getElementById('toastGo').addEventListener('click',hideToast);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')hideToast()});
