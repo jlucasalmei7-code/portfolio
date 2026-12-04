@@ -17,7 +17,7 @@ Jurista luso-brasileiro, licenciado em Direito pela NOVA School of Law (Lisboa, 
 
 - Licenciatura em Direito, NOVA School of Law (2024–2026); início do curso na PUC-Rio e na Universidade Presbiteriana Mackenzie
 - Estágio jurídico em contencioso cível, MEAZ Advogados (2023–2025)
-- Formação em direito digital e proteção de dados (PUC-SP) e em inteligência artificial (IBM SkillsBuild; UNESCO e Universidade de Oxford)
+- Formação em direito digital e proteção de dados (PUC-SP), em cibersegurança (IBM SkillsBuild) e em inteligência artificial (IBM SkillsBuild; UNESCO e Universidade de Oxford)
 - Português nativo, inglês C1, espanhol B2, francês B1
 
 ## Sobre o site
